@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-29T01:59:30.391Z",
-  "target_date": "2026-11-28",
+  "checked_at": "2026-11-30T02:40:41.104Z",
+  "target_date": "2026-11-29",
   "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
   "status": "success",
   "error": null,
@@ -8,8 +8,8 @@
   "errors": [],
   "coverage": {
     "complete": true,
-    "pages_checked": 1,
-    "listings_seen": 48,
+    "pages_checked": 2,
+    "listings_seen": 96,
     "candidates_found": 0,
     "candidates_checked": 0,
     "stop_reason": "page_only_older_dates",
@@ -17,14 +17,21 @@
       {
         "page": 1,
         "listings": 48,
-        "newest": "2026-11-27",
+        "newest": "2026-11-30",
         "oldest": "2026-11-12",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-12",
+        "oldest": "2026-11-03",
         "undated": 0,
         "ordered": true
       }
     ],
-    "page_reloads": 2,
-    "site_newest_date": "2026-11-27"
+    "site_newest_date": "2026-11-30"
   },
   "announcement_errors": [],
   "announcements": []
