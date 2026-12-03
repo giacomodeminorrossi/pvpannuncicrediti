@@ -182,7 +182,12 @@ jobs:
           [[ -f "$history_file" ]] && cp "$history_file" "$saved/history.json"
 
           for attempt in 1 2 3 4; do
-            git fetch origin main
+            # La shell è "bash -e": un fetch fallito deve restare dentro il ciclo.
+            if ! git fetch origin main; then
+              echo "Fetch non riuscito (tentativo $attempt), nuovo tentativo..."
+              sleep $((attempt * 5))
+              continue
+            fi
             git reset --hard origin/main
             cp "$saved/latest.json" data/latest.json
             [[ -f "$saved/history.json" ]] && cp "$saved/history.json" "$history_file"
