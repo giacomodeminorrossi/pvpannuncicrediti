@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-12-03T07:13:47.620Z",
+  "target_date": "2026-11-30",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 2,
+    "candidates_checked": 2,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-02",
+        "oldest": "2026-11-12",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-12",
+        "oldest": "2026-11-03",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-02"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "Cessione pro soluto credito commerciale per €.3.879.553,45= nei confronti della Savenergy Group…",
+      "credit_description": "Cessione pro soluto credito commerciale per €.3.879.553,45= nei confronti della Savenergy Group S.r.l. (cf 04536020656) ammesso definitivamente in chirografo nello stato passivo del Fallimento n. 24/2017 Savenergy Group S.r.l. Tribunale di Nocera Inferiore cron. N.13",
+      "asset_descriptions": [
+        "Cessione pro soluto credito commerciale per €.3.879.553,45= nei confronti della Savenergy Group S.r.l. ammesso definitivamente in chirografo nello stato passivo del Fallimento n. 24/2017 Tribunale di Nocera Inferiore cron. N.13"
+      ],
+      "court_or_procedure": "Tribunale di ROMA - 922/2013",
+      "publication_date": "2026-11-30",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-02-25T11:00",
+      "offer_deadline": "2027-02-24T12:00",
+      "base_auction_price": "16.384,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4667625",
+      "detail_verified": true
+    },
+    {
+      "title": "Cessione competitiva, a titolo oneroso e pro soluto, della rata 2026 del credito d'imposta…",
+      "credit_description": "Cessione competitiva, a titolo oneroso e pro soluto, della rata 2026 del credito d'imposta Superbonus (art. 119 d.l. 34/2020, cod. tributo 7719) per € 305.624,75 nominali, utilizzabile entro il 31.12.2026. Prezzo base € 305.624,75. Offerte irrevocabili via PEC entro le ore 12:00 del decimo giorno dalla pubblicazione, con cambiale a garanzia. Info e documentazione dal curatore (PEC lg28.2026cosenza@pecliquidazionigiudiziali.it).",
+      "asset_descriptions": [
+        "Cessione competitiva, a titolo oneroso e pro soluto, della rata 2026 del credito d'imposta Superbonus (art. 119 d.l. 34/2020, cod. tributo 7719) per € 305.624,75 nominali, utilizzabile entro il 31.12.2026. Prezzo base € 305.624,75. Offerte irrevocabili via PEC entro le ore 12:00 del decimo giorno dalla pubblicazione, con cambiale a garanzia. Info e documentazione dal curatore (PEC lg28.2026cosenza@pecliquidazionigiudiziali.it)."
+      ],
+      "court_or_procedure": "Tribunale di COSENZA - 28/2026",
+      "publication_date": "2026-11-30",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-09T12:00",
+      "offer_deadline": "2026-12-09T11:30",
+      "base_auction_price": "305.624,75 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4668454",
+      "detail_verified": true
+    }
+  ]
+}
