@@ -2,12 +2,12 @@ name: Controllo giornaliero PVP
 
 on:
   schedule:
-    # Un tentativo ogni ora dalle 23:07 alle 06:07 di Parigi (ora legale; con l'ora
-    # solare dalle 22:07, saltato, alle 05:07). Il controllo orario esegue solo la
-    # finestra 23:00-06:59 e salta se la data è già riuscita: i tentativi successivi
-    # servono a ripetere un controllo parziale (es. elenco anomalo del PVP) o un
-    # avvio saltato da GitHub.
-    - cron: "7 21,22,23,0,1,2,3,4 * * *"
+    # Un tentativo ogni ora. GitHub ritarda o salta spesso i trigger programmati
+    # (da fine novembre 2026 i tentativi notturni non partono quasi più e arrivano
+    # solo esecuzioni pomeridiane): per questo ogni avvio, anche di giorno, recupera
+    # le date recenti non ancora controllate con successo. Dalle 23:00 alle 06:59 di
+    # Parigi la data prioritaria resta quella del giorno appena concluso.
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       target_date:
@@ -44,32 +44,42 @@ jobs:
           local_hour="$(TZ=Europe/Paris date +%H)"
           local_timestamp="$(TZ=Europe/Paris date '+%Y-%m-%d %H:%M:%S %Z')"
           echo "Ora locale Europe/Paris: $local_timestamp"
-          if [[ "$EVENT_NAME" == "schedule" ]]; then
-            if [[ "$local_hour" == "23" ]]; then
-              target_date="$(TZ=Europe/Paris date +%F)"
-            elif (( 10#$local_hour < 7 )); then
-              target_date="$(TZ=Europe/Paris date -d yesterday +%F)"
-            else
-              echo "should_run=false" >> "$GITHUB_OUTPUT"
-              echo "Trigger programmato ignorato: ora locale $local_hour, fuori dalla finestra 23:00-06:59."
-              exit 0
-            fi
-          else
+
+          # Una data è già coperta se il suo controllo è riuscito dopo le 22:00 locali
+          # di quella stessa data (cioè a giornata praticamente conclusa).
+          already_done() {
+            local date="$1" file="data/history/$1.json" status checked local_checked
+            [[ -f "$file" ]] || return 1
+            status="$(jq -r '.status // empty' "$file")"
+            checked="$(jq -r '.checked_at // empty' "$file")"
+            [[ "$status" == "success" && -n "$checked" ]] || return 1
+            local_checked="$(TZ=Europe/Paris date -d "$checked" '+%F %H' 2>/dev/null || true)"
+            [[ "$local_checked" > "$date 22" ]]
+          }
+
+          if [[ "$EVENT_NAME" != "schedule" ]]; then
             target_date="${MANUAL_TARGET_DATE:-$(TZ=Europe/Paris date +%F)}"
-          fi
-          # Con l'ora legale entrambi i cron cadono nella finestra e controllano la
-          # stessa data: il secondo viene saltato se il primo è già riuscito.
-          history_file="data/history/$target_date.json"
-          if [[ "$EVENT_NAME" == "schedule" && -f "$history_file" ]]; then
-            previous_status="$(jq -r '.status // empty' "$history_file")"
-            previous_checked="$(jq -r '.checked_at // empty' "$history_file")"
-            previous_local=""
-            if [[ -n "$previous_checked" ]]; then
-              previous_local="$(TZ=Europe/Paris date -d "$previous_checked" '+%F %H' 2>/dev/null || true)"
+          else
+            candidates=()
+            if [[ "$local_hour" == "23" ]]; then
+              candidates+=("$(TZ=Europe/Paris date +%F)")
             fi
-            if [[ "$previous_status" == "success" && "$previous_local" > "$target_date 22" ]]; then
+            # Recupero: ieri e i giorni precedenti (fino a 4 giorni fa), dal più recente.
+            for days_ago in 1 2 3 4; do
+              candidates+=("$(TZ=Europe/Paris date -d "$days_ago days ago" +%F)")
+            done
+            target_date=""
+            for candidate in "${candidates[@]}"; do
+              if already_done "$candidate"; then
+                echo "Data $candidate già controllata con successo."
+              else
+                target_date="$candidate"
+                break
+              fi
+            done
+            if [[ -z "$target_date" ]]; then
               echo "should_run=false" >> "$GITHUB_OUTPUT"
-              echo "Data $target_date già controllata con successo (ore $previous_local): esecuzione saltata."
+              echo "Nessuna data da controllare: esecuzione saltata."
               exit 0
             fi
           fi
