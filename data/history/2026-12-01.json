@@ -1,26 +1,84 @@
 {
-  "checked_at": "2026-12-03T07:18:33.857Z",
+  "checked_at": "2026-12-03T07:20:10.849Z",
   "target_date": "2026-12-01",
   "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
-  "status": "partial",
-  "error": "1 avvisi durante il controllo; la copertura non è completa.",
-  "warnings": [
-    {
-      "code": "result_page_unverified",
-      "message": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione%2Cdesc&sortAlpha=citta%2Casc&searchWith=Raggio+d%27azione&codTipoLotto=VALORI%2FCREDITI&raggioAzione=25\", waiting until \"domcontentloaded\"\n",
-      "page": 1
-    }
-  ],
+  "status": "success",
+  "error": null,
+  "warnings": [],
   "errors": [],
   "coverage": {
-    "complete": false,
-    "pages_checked": 0,
-    "listings_seen": 0,
-    "candidates_found": 0,
-    "candidates_checked": 0,
-    "stop_reason": null,
-    "pages": []
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 3,
+    "candidates_checked": 3,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-02",
+        "oldest": "2026-11-12",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-12",
+        "oldest": "2026-11-03",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-02"
   },
   "announcement_errors": [],
-  "announcements": []
+  "announcements": [
+    {
+      "title": "LOTTO 1: Cessione del credito IVA risultante dall’ultima dichiarazione IVA Vendita competitiva…",
+      "credit_description": "LOTTO 1: Cessione del credito IVA risultante dall’ultima dichiarazione IVA Vendita competitiva telematica sui portali www.doauction.it e www.astemobili.it - Gruppo Edicom",
+      "asset_descriptions": [
+        "LOTTO 1: Cessione del credito IVA risultante dall’ultima dichiarazione IVA Vendita competitiva telematica sui portali www.doauction.it e www.astemobili.it - Gruppo Edicom"
+      ],
+      "court_or_procedure": "Tribunale di NAPOLI - 242/2014",
+      "publication_date": "2026-12-01",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2027-01-28T12:00",
+      "offer_deadline": "2027-01-27T12:00",
+      "base_auction_price": "17.683,11 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4669167",
+      "detail_verified": true
+    },
+    {
+      "title": "Quota di partecipazione di nominali euro 5.500,00, pari al 55% del capitale sociale,della società…",
+      "credit_description": "Quota di partecipazione di nominali euro 5.500,00, pari al 55% del capitale sociale,della società TISERVICE S.R.L., con sede legale in Legnano (MI), Via della Vittoria n.33",
+      "asset_descriptions": [
+        "Quota di partecipazione di nominali euro 5.500,00, pari al 55% del capitale sociale,della società TISERVICE S.R.L., con sede legale in Legnano (MI), Via della Vittoria n.33, codice fiscale, partita IVA e numero di iscrizione al Registro delle Imprese di Milano Monza Brianza Lodi 06281560968, R.E.A. MI-1881687, capitale sociale euro10.000,00 interamente versato, avente ad oggetto il commercio all’ingrosso di prodottie manufatti ferrosi e non ferrosi, macchinari, impianti, strumentazione e accessori per lalavorazione di detti prodotti, nonché la lavorazione e la produzione di componentimeccanici in leghe speciali (attività prevalente: lavorazioni di componenti in leghespeciali, codice ATECO 25.53.00)."
+      ],
+      "court_or_procedure": "Tribunale di BUSTO ARSIZIO - 2013/2025",
+      "publication_date": "2026-12-01",
+      "sale_type": "Con Incanto",
+      "sale_date": "2027-02-04T15:00",
+      "offer_deadline": "2027-02-03T12:00",
+      "base_auction_price": "119.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4669133",
+      "detail_verified": true
+    },
+    {
+      "title": "LOTTO UNICO: crediti aventi valore nominale complessivo di € 77.154,30",
+      "credit_description": "LOTTO UNICO: crediti aventi valore nominale complessivo di € 77.154,30",
+      "asset_descriptions": [
+        "LOTTO UNICO: crediti fiscali:-credito avente valore nominale totale di € 25.449,50 - anni 2026-2027. La comfort letter ha rilevato gravi incoerenze nella documentazione fiscale tali da rilevare la mancata sussistenza di alcuni dei requisiti che danno diritto alla detrazione d’imposta. -credito avente valore nominale totale di € 30.452,80 - anni 2026-2032. La comfort letter ha rilevato gravi incoerenze nella documentazione fiscale tali da rilevare la mancata sussistenza di alcuni dei requisiti che danno diritto alla detrazione d’imposta. -credito avente valore nominale totale di € 21.252,00 - anni 2027-2031. La comfort letter ha rilevato gravi incoerenze nella documentazione fiscale tali da rilevare la mancata sussistenza di alcuni dei requisiti che danno diritto alla detrazione d’imposta. Si precisa che la cessione del credito si intende effettuata pro soluto, ossia senza garanzia da parte della Procedura. In particolare, con la presentazione dell’offerta, ciascun offerente dichiara di avere effettuato ogni indagine ritenuta opportuna per procedere all’acquisto e di avere avuto accesso, sotto vincolo di confidenzialità, alla documentazione richiesta, nonché di assumersi il rischio del pagamento e delle tempistiche di pagamento dell’Amministrazione Finanziaria. Verrà messa a disposizione degli interessati la stessa documentazione predisposta dalla Procedura per ciascun credito."
+      ],
+      "court_or_procedure": "Tribunale di MILANO - 223/2025",
+      "publication_date": "2026-12-01",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-16T10:00",
+      "offer_deadline": "2026-12-15T13:00",
+      "base_auction_price": "9.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4669018",
+      "detail_verified": true
+    }
+  ]
 }
