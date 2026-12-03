@@ -68,15 +68,28 @@ jobs:
             for days_ago in 1 2 3 4; do
               candidates+=("$(TZ=Europe/Paris date -d "$days_ago days ago" +%F)")
             done
+            # Prima le date mai controllate (dalla più recente); poi, tra quelle con un
+            # controllo parziale, quella tentata da più tempo: così un giorno che resta
+            # parziale non blocca il recupero degli altri.
             target_date=""
+            retry_date=""
+            retry_checked=""
             for candidate in "${candidates[@]}"; do
               if already_done "$candidate"; then
                 echo "Data $candidate già controllata con successo."
-              else
+              elif [[ ! -f "data/history/$candidate.json" ]]; then
                 target_date="$candidate"
                 break
+              else
+                checked="$(jq -r '.checked_at // empty' "data/history/$candidate.json")"
+                echo "Data $candidate da ripetere (ultimo tentativo: ${checked:-sconosciuto})."
+                if [[ -z "$retry_date" || "$checked" < "$retry_checked" ]]; then
+                  retry_date="$candidate"
+                  retry_checked="$checked"
+                fi
               fi
             done
+            target_date="${target_date:-$retry_date}"
             if [[ -z "$target_date" ]]; then
               echo "should_run=false" >> "$GITHUB_OUTPUT"
               echo "Nessuna data da controllare: esecuzione saltata."

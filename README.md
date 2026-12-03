@@ -6,7 +6,7 @@ Controllo automatico giornaliero degli annunci pubblicati nel Portale delle Vend
 
 Il workflow GitHub Actions:
 
-1. viene avviato **ogni ora** (minuto 7). GitHub ritarda o salta spesso i trigger programmati, quindi ogni avvio sceglie da solo cosa controllare: alle 23 locali (Europe/Paris) la data di oggi, poi ieri e i tre giorni precedenti, dal più recente; controlla la prima data che non risulta già controllata con successo dopo le 22:00 di quel giorno. Se sono tutte coperte, l'esecuzione termina in pochi secondi. Così un giorno saltato di notte viene recuperato dal primo avvio utile, anche di pomeriggio; un controllo parziale viene ripetuto all'avvio successivo;
+1. viene avviato **ogni ora** (minuto 7). GitHub ritarda o salta spesso i trigger programmati, quindi ogni avvio sceglie da solo cosa controllare: alle 23 locali (Europe/Paris) la data di oggi, poi ieri e i tre giorni precedenti, dal più recente; tra quelle non ancora controllate con successo dopo le 22:00 di quel giorno, controlla prima quelle mai controllate (dalla più recente) e poi, tra quelle con un controllo parziale, quella tentata da più tempo, così un giorno che resta parziale non blocca gli altri. Se sono tutte coperte, l'esecuzione termina in pochi secondi. Così un giorno saltato di notte viene recuperato dal primo avvio utile, anche di pomeriggio;
 2. installa Node.js, Playwright e Chromium;
 3. apre la pagina PVP configurata con un browser reale in modalità headless;
 4. segue la paginazione (ordinata per data di pubblicazione) fino alla prima pagina con soli annunci più vecchi e apre le pagine di dettaglio dei candidati;
