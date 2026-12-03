@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-03T07:18:33.857Z",
+  "target_date": "2026-12-01",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "partial",
+  "error": "1 avvisi durante il controllo; la copertura non è completa.",
+  "warnings": [
+    {
+      "code": "result_page_unverified",
+      "message": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione%2Cdesc&sortAlpha=citta%2Casc&searchWith=Raggio+d%27azione&codTipoLotto=VALORI%2FCREDITI&raggioAzione=25\", waiting until \"domcontentloaded\"\n",
+      "page": 1
+    }
+  ],
+  "errors": [],
+  "coverage": {
+    "complete": false,
+    "pages_checked": 0,
+    "listings_seen": 0,
+    "candidates_found": 0,
+    "candidates_checked": 0,
+    "stop_reason": null,
+    "pages": []
+  },
+  "announcement_errors": [],
+  "announcements": []
+}
