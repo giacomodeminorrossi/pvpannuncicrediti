@@ -146,6 +146,8 @@ jobs:
       - name: Salva il risultato
         if: always() && steps.schedule_guard.outputs.should_run == 'true'
         shell: bash
+        env:
+          TARGET_DATE: ${{ steps.schedule_guard.outputs.target_date }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -156,9 +158,34 @@ jobs:
             exit 0
           fi
 
-          git commit -m "Update daily PVP results"
+          # Copia dei file prodotti da questa esecuzione: se nel frattempo un'altra
+          # esecuzione ha pubblicato dati, si riparte da main e si riapplicano questi
+          # file (latest.json e lo storico della data sono di questa esecuzione;
+          # gli ID notificati vengono uniti), invece di fallire per un conflitto.
+          saved="$RUNNER_TEMP/pvp-result"
+          mkdir -p "$saved"
+          cp data/latest.json data/notified-ids.json "$saved/"
+          history_file="data/history/$TARGET_DATE.json"
+          [[ -f "$history_file" ]] && cp "$history_file" "$saved/history.json"
+
           for attempt in 1 2 3 4; do
-            if git pull --rebase origin main && git push origin HEAD:main; then
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$saved/latest.json" data/latest.json
+            [[ -f "$saved/history.json" ]] && cp "$saved/history.json" "$history_file"
+            if [[ -f data/notified-ids.json ]]; then
+              jq -s 'add | unique' data/notified-ids.json "$saved/notified-ids.json" > "$saved/merged-ids.json"
+              mv "$saved/merged-ids.json" data/notified-ids.json
+            else
+              cp "$saved/notified-ids.json" data/notified-ids.json
+            fi
+            git add data/
+            if git diff --cached --quiet; then
+              echo "Nessuna modifica ai dati."
+              exit 0
+            fi
+            git commit -m "Update daily PVP results"
+            if git push origin HEAD:main; then
               exit 0
             fi
             echo "Push non riuscito (tentativo $attempt), nuovo tentativo..."
