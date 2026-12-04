@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-12-04T06:51:11.702Z",
+  "target_date": "2026-12-03",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 5,
+    "candidates_checked": 5,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-03",
+        "oldest": "2026-11-13",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-13",
+        "oldest": "2026-11-04",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-03"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "Credito pecuniario vantato dalla Procedura nei confronti del CONSORZIO RAETIA (C.F. e P. IVA…",
+      "credit_description": "Credito pecuniario vantato dalla Procedura nei confronti del CONSORZIO RAETIA (C.F. e P. IVA 03942880232), con sede in Verona, Via Carlo Cattaneo n. 20, del valore nominale di euro 9.741,48 (novemilasettecentoquarantuno/48), IVA compresa.",
+      "asset_descriptions": [
+        "Credito pecuniario vantato dalla Procedura nei confronti del CONSORZIO RAETIA (C.F. e P. IVA 03942880232), con sede in Verona, Via Carlo Cattaneo n. 20, del valore nominale di euro 9.741,48 (novemilasettecentoquarantuno/48), IVA compresa."
+      ],
+      "court_or_procedure": "Tribunale di ROMA - 24/2025",
+      "publication_date": "2026-12-03",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-10T13:00",
+      "offer_deadline": "2026-12-10T12:00",
+      "base_auction_price": "9.741,48 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4670790",
+      "detail_verified": true
+    },
+    {
+      "title": "N°16 TITOLI ORDINARI ISCRITTI DAL N° 000001448287 AL N°000001448302, DEL VALORE UNITARIO DI EURO…",
+      "credit_description": "N°16 TITOLI ORDINARI ISCRITTI DAL N° 000001448287 AL N°000001448302, DEL VALORE UNITARIO DI EURO 194,76; N°1 TITOLO ORDINARIO ISCRITTO AL N° 000001448303 DEL VALORE UNITARIO DI EURO 89,59; N°1 TITOLO ORDINARIO ISCRITTO AL N° 000016541745 DEL VALORE UNITARIO DI EURO 7,78",
+      "asset_descriptions": [
+        "N°16 TITOLI ORDINARI ISCRITTI DAL N° 000001448287 AL N°000001448302, DEL VALORE UNITARIO DI EURO 194,76; N°1 TITOLO ORDINARIO ISCRITTO AL N° 000001448303 DEL VALORE UNITARIO DI EURO 89,59; N°1 TITOLO ORDINARIO ISCRITTO AL N° 000016541745 DEL VALORE UNITARIO DI EURO 7,78; A NORMA DELL'ART. 12 DEL DECRETO 23 DICEMBRE 2022 N°660087 DEL MINISTRO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE, I TITOLI PAC NON UTILIZZATI DALL' INTESTATARIO PER DUE ANNI CONSECUTIVI SONO RIVERSATI NELLA RISERVA NAZIONE (CIOE' ANNULLATI); LA RESTITUZIONE ALLA RISERVA NAZIONALE E' ESEGUITA ANCHE NEL CASO IN CUI I TITOLI NON UTILIZZATI SIANO STATI NEL FRATTEMPO TRASFERITI A TERZI E, PERTANTO, QUALORA NELLE MORE DELLA PROCEDURA ESECUTIVA O SUCCESSIVAMENTE AL TRASFERIMENTO IN FAVORE DELL'ASSEGNATARIO/ACQUIRENTE, I TITOLI SIA RESTITUITI ALLA RISERVA NAZIONALE (CIOE' ANNULLATI)- PER L'EFFETTO, NULLA POTRA' ESSERE OPPOSTO AD AGEA; A NORMA DELL'ART. 27 DEL REG. (UE) N°2115/2021, L'ASSEGNATARIO/ACQUIRENTE DEI TITOLI DEVE SODDISFARE IL REQUISITO DELL'AGRICOLTORE IN ATTIVITA', A NORMA DELL'ART. 4 PAR.5, DEL MEDESIMO REGOLAMENTO E DI QUANTO PREVISTO DELL' ART.13 DEL DECRETO 23 DICEMBRE 2022 N° 660087 DEL MINISTRO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE; IN ASSENZA DI TALE REQUISITO, NON E' POSSIBILE ESEGUIRE IL TRASFERIMENTO DEI TITOLI ASSEGNATI/ACQUISTATI; IN CASO IN CUI I TITOLI PAC SUBISCANO MODIFICHE DEL NUMERO E DEL VALORE, OPPURE VARIAZIONI O MODIFICHE STABILITE DAL DIRITTO COMUNITARIO E DAGLI STRUMENTI NORMATIVI NAZIONALI DI ATTUAZIONE DI TALE NORMATIVA, SIA IL PIGNORAMENTO CHE IL SUCCESSIVO TRASFERIMENTO IN FAVORE DELL'ASSEGNATARIO/ACQUIRENTE CONTINUANO A PRODURRE EFFETTI LIMITATAMENTE AL NUMERO E AL VALORE DEI TITOLI COSI COME RICALCOLATI E PER L'EFFETTO, NULLA POTRA' ESSERE OPPOSTO AD AGEA."
+      ],
+      "court_or_procedure": "Tribunale di BRESCIA - 2140/2026",
+      "publication_date": "2026-12-03",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2026-12-17T14:15",
+      "offer_deadline": "2026-12-17T14:10",
+      "base_auction_price": "250,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4670686",
+      "detail_verified": true
+    },
+    {
+      "title": "E' pervenuta offerta irrevocabile di acquisto pari ad euro 1.500,00, per la quota di…",
+      "credit_description": "E' pervenuta offerta irrevocabile di acquisto pari ad euro 1.500,00, per la quota di partecipazione pari al 5% del c.s. di OPENMALL S.r.l. (con sede in Milano, C.so Venezia n. 21, C.F., P. IVA 11813740963), gravata da diritto di prelazione statutario e da opzione di acquisto in favore del socio fondatore prevista dai patti parasociali vigenti. La manifestazione di interesse, dovrà pervenire a mezzo PEC all’indirizzo lg238.2025milano@pecliquidazionigiudiziali.it",
+      "asset_descriptions": [
+        "TRIBUNALE CIVILE DI MILANO SEZIONE SECONDA CIVILELiquidazione Giudiziale API S.r.l. – R.G. n. 238/2025Giudice delegato: dott. Lorenzo Lentini Curatore: dott. Andrea Carlo Zonca AVVISO DI RICERCA OFFERTE MIGLIORATIVE PER LA PARTECIPAZIONE SOCIETARIA IN OPENMALL S.r.l. Si rende noto che è pervenuta offerta irrevocabile di acquisto pari ad euro 1.500,00, per la quota di partecipazione pari al 5% del capitale sociale della società OPENMALL S.r.l. (con sede legale in Milano, Corso Venezia n. 21, C.F., P. IVA e n. iscrizione Reg. Imprese 11813740963), gravata da diritto di prelazione statutario e da opzione di acquisto in favore del socio fondatore prevista dai patti parasociali vigenti, per il cui dettaglio e vincoli si rimanda a quanto stabilito nell’invito a manifestare interesse. La manifestazione di interesse, che dovrà essere formulata secondo quanto stabilito nell’invito a manifestare interesse, dovrà pervenire a mezzo PEC all’indirizzo lg238.2025milano@pecliquidazionigiudiziali.it entro e non oltre le ore 12:00 del giorno 23 dicembre 2026. Al fine di ottenere l’accesso alla documentazione utile per la valutazione della partecipazione, è possibile inoltrare una PEC all’indirizzo lg238.2025milano@pecliquidazionigiudiziali.it nei termini e modalità stabiliti nell’invito a manifestare interesse."
+      ],
+      "court_or_procedure": "CIVILE DI MILANO SEZIONE SECONDA CIVILELiquidazione Giudiziale API S.r.l. – R.G. n. 238/2025Giudice delegato: dott. Lorenzo LentiniCuratore: dott. Andrea Carlo ZoncaAVVISO DI RICERCA OFFERTE MIGLIORATIVE PER LA PARTECIPAZIONE SOCIETARIA IN OPENMALL S.r.l.Si rende noto che è pervenuta offerta irrevocabile di acquisto pari ad euro 1.500,00, per la quota di partecipazione pari al 5% del capitale sociale della società OPENMALL S.r.l. (con sede legale in Milano, Corso Venezia n. 21, C.F., P. IVA e n. iscrizione Reg. Imprese 11813740963), gravata da diritto di prelazione statutario e da opzione di acquisto in favore del socio fondatore prevista dai patti parasociali vigenti, per il cui dettaglio e vincoli si rimanda a quanto stabilito nell’invito a manifestare interesse.La manifestazione di interesse, che dovrà essere formulata secondo quanto stabilito nell’invito a manifestare interesse, dovrà pervenire a mezzo PEC all’indirizzo lg238.2025milano@pecliquidazionigiudiziali.it entro e non oltre le ore 12:00 del giorno 23 dicembre 2026.Al fine di ottenere l’accesso alla documentazione utile per la valutazione della partecipazione, è possibile inoltrare una PEC all’indirizzo lg238.2025milano@pecliquidazionigiudiziali.it nei termini e modalità stabiliti nell’invito a manifestare interesse. - 238/2025",
+      "publication_date": "2026-12-03",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-23T12:30",
+      "offer_deadline": "2026-12-23T12:00",
+      "base_auction_price": "1.500,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4670495",
+      "detail_verified": true
+    },
+    {
+      "title": "N. 8 Titoli della Politica Agricola Comune (Titoli PAC / AGEA) per la campagna 2026",
+      "credit_description": "N. 8 Titoli della Politica Agricola Comune (Titoli PAC / AGEA) per la campagna 2026",
+      "asset_descriptions": [
+        "N. 8 Titoli della Politica Agricola Comune (Titoli PAC / AGEA) per la campagna 2026"
+      ],
+      "court_or_procedure": "Tribunale di SIRACUSA - 1365/2026",
+      "publication_date": "2026-12-03",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2027-01-26T12:00",
+      "offer_deadline": "2027-01-25T13:00",
+      "base_auction_price": "825,04 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4670408",
+      "detail_verified": true
+    },
+    {
+      "title": "INVITO A MANIFESTARE INTERESSEGli Organi della procedura invitano i soggetti interessati a far…",
+      "credit_description": "INVITO A MANIFESTARE INTERESSEGli Organi della procedura invitano i soggetti interessati a far pervenire la loro manifestazione di interesse per l'acquisto di: Partecipazione pari al 100% del capitale sociale di SANTI CONSULTING S.r.l. CF. e P. Iva 03139511202, con sede in Monghidoro (BO), Via Provinciale 31, al prezzo di € 8.000,00.",
+      "asset_descriptions": [
+        "Partecipazione pari al 100% del capitale sociale di SANTI CONSULTING S.r.l. CF. e P. Iva 03139511202, con sede in Monghidoro (BO), Via Provinciale 31, al prezzo di € 8.000,00."
+      ],
+      "court_or_procedure": "Tribunale di BOLOGNA - 100/2017",
+      "publication_date": "2026-12-03",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-03T10:00",
+      "offer_deadline": "2027-01-02T12:00",
+      "base_auction_price": "8.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4670319",
+      "detail_verified": true
+    }
+  ]
+}
