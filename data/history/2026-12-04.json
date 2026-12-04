@@ -1,0 +1,189 @@
+{
+  "checked_at": "2026-12-04T23:09:25.139Z",
+  "target_date": "2026-12-04",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 10,
+    "candidates_checked": 10,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-04",
+        "oldest": "2026-11-20",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-20",
+        "oldest": "2026-11-04",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-04"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "•Credito IVA di un valore nominale di complessivi € 77.000,00 circa, ritenuto esigibile nella…",
+      "credit_description": "•Credito IVA di un valore nominale di complessivi € 77.000,00 circa, ritenuto esigibile nella misura di € 50.540,00 circa, al prezzo base di € 33.750,00•Credito Ires di € 68.000,00 circa al prezzo basedi € 53.000,00",
+      "asset_descriptions": [
+        "•Credito IVA di un valore nominale di complessivi € 77.000,00 circa, ritenuto esigibile nella misura di € 50.540,00 circa, al prezzo base di € 33.750,00•Credito Ires di € 68.000,00 circa al prezzo basedi € 53.000,00"
+      ],
+      "court_or_procedure": "Tribunale di BARI - 14181/2002",
+      "publication_date": "2026-12-04",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2027-01-15T10:00",
+      "offer_deadline": "2027-01-12T00:00",
+      "base_auction_price": "86.750,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671495",
+      "detail_verified": true
+    },
+    {
+      "title": "LIQUIDAZIONE GIUDIZIALE DI REON SRL - LOTTO 4: Crediti fiscali derivanti da Bonus edilizi ex D.L.…",
+      "credit_description": "LIQUIDAZIONE GIUDIZIALE DI REON SRL - LOTTO 4: Crediti fiscali derivanti da Bonus edilizi ex D.L. 34/2020",
+      "asset_descriptions": [
+        "LIQUIDAZIONE GIUDIZIALE DI REON SRL - LOTTO 4: Crediti fiscali derivanti da Bonus edilizi ex D.L. 34/2020, codice tributo 7706, anni di riferimento dal 2026 al 2032, di complessivi nominali Euro 100.409,47, e precisamente i crediti dettagliatamente descritti nel tabulato allegato all'avviso di vendita, consultabile e scaricabile nella sezione \"Documenti\" della presente scheda pubblicitaria. Si invitano gli interessati a prenderne visione. *** Si precisa che la partecipazione alla cessione di crediti in oggetto è riservata agli Istituti Bancari ed agli intermediari finanziari iscritti all'albo di cui all'art. 106 del T.U.B. e pertanto i crediti medesimi potranno essere trasferiti solo ed esclusivamente alle predette categorie di soggetti. Laddove un soggetto diverso da Istituti Bancari ed intermediari finanziari iscritti all'albo di cui all'art. 106 del T.U.B. dovesse decidere comunque di partecipare all'asta e aggiudicarsi i crediti fiscali, il mancato trasferimento non sarà addebitabile alla Procedura o a IVG Modena e il deposito cauzionale versato, l'eventuale saldo prezzo di aggiudicazione e gli onorari di IVG Modena verranno definitivamente trattenuti dalla Procedura. ***"
+      ],
+      "court_or_procedure": "Tribunale di MODENA - 11/2026",
+      "publication_date": "2026-12-04",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-11T15:00",
+      "offer_deadline": "2026-12-10T23:59",
+      "base_auction_price": "22.239,13 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671491",
+      "detail_verified": true
+    },
+    {
+      "title": "Crediti fiscali ex art. 119 DL. 34/2020, derivanti da sconto superbonus, cedibili entro l’anno…",
+      "credit_description": "Crediti fiscali ex art. 119 DL. 34/2020, derivanti da sconto superbonus, cedibili entro l’anno 2026 pari a complessivi €. 10.286,75",
+      "asset_descriptions": [
+        "Crediti fiscali ex art. 119 DL. 34/2020, derivanti da sconto superbonus, cedibili entro l’anno 2026 pari a complessivi €. 10.286,75"
+      ],
+      "court_or_procedure": "Tribunale di MESSINA - 12/2026",
+      "publication_date": "2026-12-04",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-07T11:30",
+      "offer_deadline": "2026-12-07T11:00",
+      "base_auction_price": "6.686,39 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671360",
+      "detail_verified": true
+    },
+    {
+      "title": "Lotto 2 - n. 24 titoli PAC identificati dal prog. 2149083 al prog. 2149106, del valore unitario di…",
+      "credit_description": "Lotto 2 - n. 24 titoli PAC identificati dal prog. 2149083 al prog. 2149106, del valore unitario di euro 139,50, valore di gruppo euro 3.348,00; - 2 titoli PAC identificati dal prog. 11444572 al prog. 11444573, del valore unitario di euro 139,50, valore di gruppo euro 279,00; 1 titolo PAC identificato n. 12518630, del valore unitario di euro 139,50, valore di gruppo euro 139,50; 21 titoli PAC identificati dal prog. 2149006 al prog. 2149038, del valore unitario di euro 139,50, valore di gruppo euro 2.929,50.",
+      "asset_descriptions": [
+        "Lotto 2 - n. 24 titoli PAC identificati dal prog. 2149083 al prog. 2149106, del valore unitario di euro 139,50, valore di gruppo euro 3.348,00; - 2 titoli PAC identificati dal prog. 11444572 al prog. 11444573, del valore unitario di euro 139,50, valore di gruppo euro 279,00; 1 titolo PAC identificato n. 12518630, del valore unitario di euro 139,50, valore di gruppo euro 139,50; 21 titoli PAC identificati dal prog. 2149006 al prog. 2149038, del valore unitario di euro 139,50, valore di gruppo euro 2.929,50."
+      ],
+      "court_or_procedure": "Tribunale di BOLOGNA - 71/2025",
+      "publication_date": "2026-12-04",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-13T11:00",
+      "offer_deadline": "2027-01-13T09:30",
+      "base_auction_price": "3.013,20 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671337",
+      "detail_verified": true
+    },
+    {
+      "title": "Lotto 1 - n. 50 titoli PAC (o diritti all'aiuto) identificati dal progressivo n. 000001697795 al…",
+      "credit_description": "Lotto 1 - n. 50 titoli PAC (o diritti all'aiuto) identificati dal progressivo n. 000001697795 al progressivo n. 000001697844, del valore unitario di euro 139,50, valore di gruppo euro 6.975,00; n. 6 titoli PAC (o diritti all'aiuto) identificati dal progressivo n. 000000134712 al progressivo n. 000000134717, del valore unitario di euro 187,09, valore di gruppo euro 1.122,54, art. 24 UE 2021/2115, come dettagliatamente indicati nell'estratto del registro nazionale titoli Agea;",
+      "asset_descriptions": [
+        "Lotto 1 - n. 50 titoli PAC (o diritti all'aiuto) identificati dal progressivo n. 000001697795 al progressivo n. 000001697844, del valore unitario di euro 139,50, valore di gruppo euro 6.975,00; n. 6 titoli PAC (o diritti all'aiuto) identificati dal progressivo n. 000000134712 al progressivo n. 000000134717, del valore unitario di euro 187,09, valore di gruppo euro 1.122,54, art. 24 UE 2021/2115, come dettagliatamente indicati nell'estratto del registro nazionale titoli Agea;"
+      ],
+      "court_or_procedure": "Tribunale di BOLOGNA - 71/2025",
+      "publication_date": "2026-12-04",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-13T11:00",
+      "offer_deadline": "2027-01-13T09:30",
+      "base_auction_price": "3.643,68 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671334",
+      "detail_verified": true
+    },
+    {
+      "title": "Cessione Pro Soluto di Crediti Fiscali Tracciabili - vendita telematica sulla piattaforma…",
+      "credit_description": "Cessione Pro Soluto di Crediti Fiscali Tracciabili - vendita telematica sulla piattaforma www.gobid.it n.34727",
+      "asset_descriptions": [
+        "LOTTO UNICO - ANNUALITÀ 2026 – CESSIONE PRO SOLUTO DI CREDITI FISCALI TRACCIABILI – CEDIBILI A CHIUNQUE E POI TRE VOLTE A SOGGETTI “QUALIFICATI” TRACCIABILI PRESENTI NEL CASSETTO FISCALE Trattasi dei crediti fiscali derivanti da Bonus Edilizi, presenti nella piattaforma cessione crediti dell’Agenzia delle Entrate “cassetto fiscale” della Procedura, relativi all’annualità 2026: - Tributo 7719 – Sconto Superbonus 110 art. 119 D.L. 34/2020 – opz. da 01/04/2023, annualità 2026, per Euro 229.453,00; - Tributo 7716 – Sconto Ristrutturazione art. 121 D.L. n. 34/2020, annualità 2026, per Euro 5.328,90. IN TOTALE PER UN VALORE NOMINALE AMMONTANTE AD EURO 234.781,90"
+      ],
+      "court_or_procedure": "Tribunale di BRESCIA - 71/2026",
+      "publication_date": "2026-12-04",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-16T15:01",
+      "offer_deadline": "2026-12-16T15:00",
+      "base_auction_price": "23.478,19 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671297",
+      "detail_verified": true
+    },
+    {
+      "title": "credito da Sentenza del Tribunale Penale di Firenze R.G. n. 5751/2024 del 20/11/2024 con pagamento…",
+      "credit_description": "credito da Sentenza del Tribunale Penale di Firenze R.G. n. 5751/2024 del 20/11/2024 con pagamento di provvisionale immediatamente esecutiva dell’importo dieuro 400.000,00 (quattrocentomila/00), oltre alla rifusione di spese legali liquidate nella misura di € 4.065,00, oltre spese generali, IVA e CAP e spese anticipate per € 50,68 a carico edin solido dei Sigg.ri Bacci Stefano nato a San Miniato (PI) il 25/03/1974, c.f. BCCSFN74C25I046Q e Guidi Claudio nato a Firenze il 04/05/1973, c.f. GDUCLD73E04D612B.",
+      "asset_descriptions": [
+        "credito nascente da Sentenza del Tribunale Penale di Firenze R.G. n. 5751/2024 emessa in data 20 novembre 2024 con pagamento di provvisionale immediatamente esecutiva dell’importo dieuro 400.000,00 (quattrocentomila/00), oltre alla rifusione di spese legali liquidate nella misura di euro 4.065,00, oltre spese generali, IVA e CAP e spese anticipate per euro 50,68 a carico ed in solido dei Sigg.ri Bacci Stefano nato a San Miniato (PI) il 25/03/1974, codice fiscale BCCSFN74C25I046Q e Guidi Claudio nato a Firenze il 04/05/1973, codice fiscale GDUCLD73E04D612B."
+      ],
+      "court_or_procedure": "Tribunale di FIRENZE - 210/2015",
+      "publication_date": "2026-12-04",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-12T16:00",
+      "offer_deadline": "2027-01-11T12:00",
+      "base_auction_price": "90.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671262",
+      "detail_verified": true
+    },
+    {
+      "title": "Cessione Pro Soluto Crediti d'Imposta Superbonus 110% (Cod. Tributo 7719) - vendita telematica…",
+      "credit_description": "Cessione Pro Soluto Crediti d'Imposta Superbonus 110% (Cod. Tributo 7719) - vendita telematica sulla piattaforma www.gobid.it n.34722",
+      "asset_descriptions": [
+        "Cessione pro soluto (art. 1266, comma 1, c.c.) di crediti d'imposta Superbonus 110% (art. 119 D.L. 34/2020), Codice Tributo 7719, annualità 2026, per un valore nominale complessivo pari a € 79.756,25 riferiti a tre distinte operazioni (n. 43 rate cedibili)"
+      ],
+      "court_or_procedure": "Tribunale di TORINO - 261/2026",
+      "publication_date": "2026-12-04",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-17T15:01",
+      "offer_deadline": "2026-12-17T15:00",
+      "base_auction_price": "24.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671143",
+      "detail_verified": true
+    },
+    {
+      "title": "Credito IVA Post Fallimento - vendita telematica sulla piattaforma www.gobid.it n.34585",
+      "credit_description": "Credito IVA Post Fallimento - vendita telematica sulla piattaforma www.gobid.it n.34585",
+      "asset_descriptions": [
+        "Il lotto comprende l’intero importo del credito IVA generato nel corso della procedura, al momento quantificato in euro 13.038,59 (S.E. & O.) determinato dal credito IVA risultante dalla dichiarazione annuale IVA 2026 (anno 2025) euro 24.885,00, parzialmente utilizzato in compensazione, a cui vanno ad aggiungersi il credito di euro 8.429,82, per fatture ricevute nel corso del 2026, nonché ulteriore credito in corso di maturazione nel 2027, stimato in euro 1.079,77, oltre ogni altro credito IVA che si potrà generare entro la chiusura della procedura."
+      ],
+      "court_or_procedure": "Tribunale di ANCONA - 11/2020",
+      "publication_date": "2026-12-04",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-11T16:01",
+      "offer_deadline": "2027-01-11T16:00",
+      "base_auction_price": "6.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671097",
+      "detail_verified": true
+    },
+    {
+      "title": "Cessione Pro Soluto Crediti d'Imposta Superbonus 110% (Cod. Tributo 7719) - vendita telematica…",
+      "credit_description": "Cessione Pro Soluto Crediti d'Imposta Superbonus 110% (Cod. Tributo 7719) - vendita telematica sulla piattaforma www.gobid.it n.34724",
+      "asset_descriptions": [
+        "Cessione pro soluto di crediti d'imposta Superbonus 110% (art. 119 D.L. 34/2020), Codice Tributo 7719, annualità 2026, per un valore nominale complessivo pari a € 6.136,00 Per ulteriori informazioni consultare la documentazione in allegato"
+      ],
+      "court_or_procedure": "Tribunale di TORINO - 238/2025",
+      "publication_date": "2026-12-04",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-17T16:02",
+      "offer_deadline": "2026-12-17T16:00",
+      "base_auction_price": "3.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671039",
+      "detail_verified": true
+    }
+  ]
+}
