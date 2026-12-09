@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T04:14:18.928Z",
-  "target_date": "2026-12-07",
+  "checked_at": "2026-12-09T02:28:52.179Z",
+  "target_date": "2026-12-08",
   "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
   "status": "success",
   "error": null,
@@ -8,10 +8,10 @@
   "errors": [],
   "coverage": {
     "complete": true,
-    "pages_checked": 2,
-    "listings_seen": 96,
-    "candidates_found": 2,
-    "candidates_checked": 2,
+    "pages_checked": 1,
+    "listings_seen": 48,
+    "candidates_found": 0,
+    "candidates_checked": 0,
     "stop_reason": "page_only_older_dates",
     "pages": [
       {
@@ -21,49 +21,11 @@
         "oldest": "2026-11-20",
         "undated": 0,
         "ordered": true
-      },
-      {
-        "page": 2,
-        "listings": 48,
-        "newest": "2026-11-20",
-        "oldest": "2026-11-05",
-        "undated": 0,
-        "ordered": true
       }
     ],
+    "page_reloads": 2,
     "site_newest_date": "2026-12-07"
   },
   "announcement_errors": [],
-  "announcements": [
-    {
-      "title": "Quota di partecipazione pari al 95% (nominale euro 9.500,00) del capitale di Assioma Società…",
-      "credit_description": "Quota di partecipazione pari al 95% (nominale euro 9.500,00) del capitale di Assioma Società Consortile a r.l., c.f. 09702791212, con sede in Napoli. Quota versata per euro 2.375,00; restano da versare euro 7.125,00, a carico dell'acquirente. Prelazione degli altri soci (art. 6 statuto). Procedura competitiva ex art. 216 CCII: prezzo base euro 2.375,00, rilancio minimo euro 250,00. Offerte via PEC entro le ore 16:00 del 14/01/2027; gara il 15/01/2027 ore 12:00.",
-      "asset_descriptions": [
-        "Quota di partecipazione del valore nominale di euro 9.500,00, pari al 95% del capitale sociale di euro 10.000,00, di Assioma Società Consortile a r.l. (sigla Assioma S.C. a r.l.), con sede legale in Napoli, Via Benedetto De Falco 16, c.f. e iscrizione al Registro delle Imprese di Napoli 09702791212, REA NA-1051109, detenuta dalla società in liquidazione giudiziale Alchimia S.r.l. La quota risulta versata per euro 2.375,00; restano da versare euro 7.125,00, a carico dell'acquirente, oltre agli eventuali contributi consortili ex art. 15-ter dello statuto. Altri soci: SIT Impianti S.r.l. (3%) ed Elettrotermica Bonavolontà S.r.l. (2%), titolari del diritto di prelazione ex art. 6 dello statuto. La società non ha mai depositato bilanci; l'attestazione SOA è scaduta il 31/03/2026; secondo quanto riferito, il consorzio non ha mai operato e non possiede beni. Vendita nello stato di fatto e di diritto in cui si trova, senza alcuna garanzia. Per tutte le condizioni si rinvia all'avviso di vendita allegato."
-      ],
-      "court_or_procedure": "Tribunale di NAPOLI - 63/2024",
-      "publication_date": "2026-12-07",
-      "sale_type": "Competitiva",
-      "sale_date": "2027-01-15T12:00",
-      "offer_deadline": "2027-01-14T16:00",
-      "base_auction_price": "2.375,00 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671838",
-      "detail_verified": true
-    },
-    {
-      "title": "Titoli PAC, come da registro nazionale titoli allegato.",
-      "credit_description": "Titoli PAC, come da registro nazionale titoli allegato.",
-      "asset_descriptions": [
-        "Titoli PAC, come da registro nazionale titoli allegato."
-      ],
-      "court_or_procedure": "Tribunale di Napoli nord in Aversa - 2511/2026",
-      "publication_date": "2026-12-07",
-      "sale_type": "Competitiva",
-      "sale_date": "2027-01-21T15:00",
-      "offer_deadline": "2027-01-21T13:00",
-      "base_auction_price": "1.295,76 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4671784",
-      "detail_verified": true
-    }
-  ]
+  "announcements": []
 }
