@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-10T06:45:16.490Z",
-  "target_date": "2026-12-09",
+  "checked_at": "2026-12-10T23:58:14.468Z",
+  "target_date": "2026-12-10",
   "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
   "status": "success",
   "error": null,
@@ -10,44 +10,59 @@
     "complete": true,
     "pages_checked": 2,
     "listings_seen": 96,
-    "candidates_found": 1,
-    "candidates_checked": 1,
+    "candidates_found": 2,
+    "candidates_checked": 2,
     "stop_reason": "page_only_older_dates",
     "pages": [
       {
         "page": 1,
         "listings": 48,
-        "newest": "2026-12-09",
-        "oldest": "2026-11-20",
+        "newest": "2026-12-10",
+        "oldest": "2026-11-23",
         "undated": 0,
         "ordered": true
       },
       {
         "page": 2,
         "listings": 48,
-        "newest": "2026-11-20",
-        "oldest": "2026-11-05",
+        "newest": "2026-11-23",
+        "oldest": "2026-11-06",
         "undated": 0,
         "ordered": true
       }
     ],
-    "site_newest_date": "2026-12-09"
+    "site_newest_date": "2026-12-10"
   },
   "announcement_errors": [],
   "announcements": [
     {
-      "title": "1) CREDITO FISCALE DI € 65.693,00 – ANNO DI RIFERIMENTO 2025 - DERIVANTE SCONTO - SUPERBONUS ART.…",
-      "credit_description": "1) CREDITO FISCALE DI € 65.693,00 – ANNO DI RIFERIMENTO 2025 - DERIVANTE SCONTO - SUPERBONUS ART. 119 DL N. 34/2020 - ART. 121 DL N. 34/2020 – CODICE TRIBUTO 7711. 2)CREDITO FISCALE DI € 2.475,00– ANNO DI RIFERIMENTO 2025 - DERIVANTE DA SCONTO RISTRUTT. ART. 121 DL N. 34-2020 – CODICE TRIBUTO 7716. 3) CREDITO FISCALE DI € 26.485,50 - ANNO DI RIFERIMENTO 2025 - DERIVANTE DA SCONTO - SUPERBONUS ART. 119 DL N. 34/2020 - ART. 121 DL N. 34/2020 - OPZIONI DAL 01/11/2022 – CODICE TRIBUTO 7718.",
+      "title": "CESSIONE CREDITI FISCALI DA SUPER BONUS COD. 7705 SCADENZA 31/12/2026",
+      "credit_description": "CESSIONE CREDITI FISCALI DA SUPER BONUS COD. 7705 SCADENZA 31/12/2026",
       "asset_descriptions": [
-        "1) CREDITO FISCALE DI € 65.693,00 – ANNO DI RIFERIMENTO 2025 - DERIVANTE SCONTO - SUPERBONUS ART. 119 DL N. 34/2020 - ART. 121 DL N. 34/2020 – CODICE TRIBUTO 7711. 2)CREDITO FISCALE DI € 2.475,00– ANNO DI RIFERIMENTO 2025 - DERIVANTE DA SCONTO RISTRUTT. ART. 121 DL N. 34-2020 – CODICE TRIBUTO 7716. 3) CREDITO FISCALE DI € 26.485,50 - ANNO DI RIFERIMENTO 2025 - DERIVANTE DA SCONTO - SUPERBONUS ART. 119 DL N. 34/2020 - ART. 121 DL N. 34/2020 - OPZIONI DAL 01/11/2022 – CODICE TRIBUTO 7718."
+        "CESSIONE CREDITI FISCALI DA SUPER BONUS COD. 7705 SCADENZA 31/12/2026"
       ],
-      "court_or_procedure": "Tribunale di SALERNO - 45/2023",
-      "publication_date": "2026-12-09",
+      "court_or_procedure": "Tribunale di TORINO - 51/2026",
+      "publication_date": "2026-12-10",
       "sale_type": "Competitiva",
-      "sale_date": "2026-12-17T10:00",
-      "offer_deadline": "2026-12-16T12:00",
-      "base_auction_price": "70.990,12 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4672253",
+      "sale_date": "2026-12-17T12:00",
+      "offer_deadline": "2026-12-17T11:50",
+      "base_auction_price": "50.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4673130",
+      "detail_verified": true
+    },
+    {
+      "title": "LOTTO UNICO - CREDITO DI IMPOSTA EX ART. 199 CO. 1 E SS. D.L. N. 34/2020 (C.D. SUPERBONUS…",
+      "credit_description": "LOTTO UNICO - CREDITO DI IMPOSTA EX ART. 199 CO. 1 E SS. D.L. N. 34/2020 (C.D. SUPERBONUS ENERGETICO E SISMICO) ATTUALMENTE TRASFERITO NEL CASSETTO FISCALE DELLA SOCIETA' IN LIQUIDAZIONE GIUDIZIALE, COSTITUTITO DA NUMERO 34 POSIZIONI, PER UN VALORE PARI AD EURO 930.939,73",
+      "asset_descriptions": [
+        "LOTTO UNICO - CREDITO DI IMPOSTA EX ART. 199 CO. 1 E SS. D.L. N. 34/2020 (C.D. SUPERBONUS ENERGETICO E SISMICO) ATTUALMENTE TRASFERITO NEL CASSETTO FISCALE DELLA SOCIETA' IN LIQUIDAZIONE GIUDIZIALE, COSTITUTITO DA NUMERO 34 POSIZIONI, PER UN VALORE PARI AD EURO 930.939,73"
+      ],
+      "court_or_procedure": "Tribunale di BOLOGNA - 77/2025",
+      "publication_date": "2026-12-10",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-16T10:30",
+      "offer_deadline": "2026-12-15T12:00",
+      "base_auction_price": "744.751,78 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4673127",
       "detail_verified": true
     }
   ]
