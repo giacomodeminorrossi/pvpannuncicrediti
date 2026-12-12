@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-12T07:36:22.419Z",
+  "target_date": "2026-12-11",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 1,
+    "candidates_checked": 1,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-11",
+        "oldest": "2026-11-23",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-23",
+        "oldest": "2026-11-06",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-11"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "CREDITI FISCALI",
+      "credit_description": "CREDITI FISCALI",
+      "asset_descriptions": [
+        "Vendita pro soluto dei crediti fiscali relativi al Codice Tributo 7715 per sconto Bonus Facciate art. 1, commi 219 e 220, legge n. 160/2019 e art. 121 DL n. 34-2020 relativi alla sola annualità del 2026 dal valore nominale annuo di euro 20.880,00, nonché crediti fiscali relativi al Codice Tributo 7711 per sconto superbonus 110 art.119 DL n.34-2020 relativi alla sola annualità del 2026 dal valore nominale annuo di euro 7.233,00, nonché crediti fiscali relativi al Codice Tributo 7719 per sconto superbonus 110 art.119 DL n.34-2020 relativi alla sola annualità del 2026 dal valore nominale annuo di euro 28,00 presenti nel cassetto fiscale della ditta individuale posta in Liquidazione Giudiziale.SPESE: DIRITTI 10% PIU’ IVAIVA SU AGGIUDICAZIONE NOLA GARA SI SVOLGERA’ A MEZZO GARA TELEMATICA SUL PORTALE: https://ivgumbria.fallcoaste.it/ TERMINE ISCRIZIONE PER PARTECIPARE ALLA GARA TRAMITE BONIFICO ENTRO IL 13/12/2026,OPPURE TRAMITE CARTA DI CREDITO 21/12/2026 ORE 09:45PRENOTAZIONE VISITA A MEZZO EMAIL fallimenti@ivgumbria.eu"
+      ],
+      "court_or_procedure": "Tribunale di PERUGIA - 42/2026",
+      "publication_date": "2026-12-11",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2026-12-21T10:00",
+      "offer_deadline": "2026-12-21T09:45",
+      "base_auction_price": "14.070,50 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4673673",
+      "detail_verified": true
+    }
+  ]
+}
