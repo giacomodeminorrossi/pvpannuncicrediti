@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-14T04:58:12.563Z",
-  "target_date": "2026-12-13",
+  "checked_at": "2026-12-14T22:16:31.972Z",
+  "target_date": "2026-12-14",
   "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
   "status": "success",
   "error": null,
@@ -8,24 +8,62 @@
   "errors": [],
   "coverage": {
     "complete": true,
-    "pages_checked": 1,
-    "listings_seen": 48,
-    "candidates_found": 0,
-    "candidates_checked": 0,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 2,
+    "candidates_checked": 2,
     "stop_reason": "page_only_older_dates",
     "pages": [
       {
         "page": 1,
         "listings": 48,
-        "newest": "2026-12-11",
+        "newest": "2026-12-14",
         "oldest": "2026-11-23",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-23",
+        "oldest": "2026-11-09",
         "undated": 0,
         "ordered": true
       }
     ],
-    "page_reloads": 3,
-    "site_newest_date": "2026-12-11"
+    "site_newest_date": "2026-12-14"
   },
   "announcement_errors": [],
-  "announcements": []
+  "announcements": [
+    {
+      "title": "Cessione Credito Iva maturando",
+      "credit_description": "Cessione Credito Iva maturando",
+      "asset_descriptions": [
+        "Credito iva maturando"
+      ],
+      "court_or_procedure": "Tribunale di BRESCIA - 121/2020",
+      "publication_date": "2026-12-14",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-30T14:15",
+      "offer_deadline": "2026-12-30T14:00",
+      "base_auction_price": "34.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4667174",
+      "detail_verified": true
+    },
+    {
+      "title": "LIQUIDAZIONE GIUDIZIALE DI REON SRL - LOTTO 4: Crediti fiscali derivanti da Bonus edilizi ex D.L.…",
+      "credit_description": "LIQUIDAZIONE GIUDIZIALE DI REON SRL - LOTTO 4: Crediti fiscali derivanti da Bonus edilizi ex D.L. 34/2020",
+      "asset_descriptions": [
+        "LIQUIDAZIONE GIUDIZIALE DI REON SRL - LOTTO 4: Crediti fiscali derivanti da Bonus edilizi ex D.L. 34/2020, codice tributo 7706, anni di riferimento dal 2026 al 2032, di complessivi nominali Euro 100.409,47, e precisamente i crediti dettagliatamente descritti nel tabulato allegato all'avviso di vendita, consultabile e scaricabile nella sezione \"Documenti\" della presente scheda pubblicitaria. Si invitano gli interessati a prenderne visione. *** Si precisa che la partecipazione alla cessione di crediti in oggetto è riservata agli Istituti Bancari ed agli intermediari finanziari iscritti all'albo di cui all'art. 106 del T.U.B. e pertanto i crediti medesimi potranno essere trasferiti solo ed esclusivamente alle predette categorie di soggetti. Laddove un soggetto diverso da Istituti Bancari ed intermediari finanziari iscritti all'albo di cui all'art. 106 del T.U.B. dovesse decidere comunque di partecipare all'asta e aggiudicarsi i crediti fiscali, il mancato trasferimento non sarà addebitabile alla Procedura o a IVG Modena e il deposito cauzionale versato, l'eventuale saldo prezzo di aggiudicazione e gli onorari di IVG Modena verranno definitivamente trattenuti dalla Procedura. ***"
+      ],
+      "court_or_procedure": "Tribunale di MODENA - 11/2026",
+      "publication_date": "2026-12-14",
+      "sale_type": "Competitiva",
+      "sale_date": "2026-12-22T14:00",
+      "offer_deadline": "2026-12-21T23:59",
+      "base_auction_price": "16.679,35 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4674141",
+      "detail_verified": true
+    }
+  ]
 }
