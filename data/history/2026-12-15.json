@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-12-16T07:42:43.367Z",
+  "target_date": "2026-12-15",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 5,
+    "candidates_checked": 5,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-15",
+        "oldest": "2026-11-24",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-24",
+        "oldest": "2026-11-10",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-15"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "Vendita competitiva, in lotto unico, del credito IVA della società maturato e chiesto a rimborso…",
+      "credit_description": "Vendita competitiva, in lotto unico, del credito IVA della società maturato e chiesto a rimborso con la dichiarazione IVA relativa all’anno 2025, trasmessa in data 30 aprile 2026 (euro 85.457,00) e del credito IVA che maturerà negli anni 2026 e 2027 sino alla chiusura della procedura di Liquidazione del Patrimonio.",
+      "asset_descriptions": [
+        "vendita competitiva, in lotto unico, del credito IVA della società maturato e chiesto a rimborso con la dichiarazione IVA relativa all’anno 2025, trasmessa in data 30 aprile 2026 (euro 85.457,00) e del credito IVA che maturerà negli anni 2026 e 2027 sino alla chiusura della procedura di Liquidazione del Patrimonio."
+      ],
+      "court_or_procedure": "Tribunale di MILANO - 44/2022",
+      "publication_date": "2026-12-15",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-26T15:00",
+      "offer_deadline": "2026-01-25T12:00",
+      "base_auction_price": "40.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675307",
+      "detail_verified": true
+    },
+    {
+      "title": "UN TITOLO PAC CON NUMERO PROGRESSIVO 000002380178, VALORE UNITARIO 18,49",
+      "credit_description": "UN TITOLO PAC CON NUMERO PROGRESSIVO 000002380178, VALORE UNITARIO 18,49",
+      "asset_descriptions": [
+        "UN TITOLO PAC CON NUMERO PROGRESSIVO 000002380178, VALORE UNITARIO 18,49"
+      ],
+      "court_or_procedure": "Tribunale di IVREA - 1807/2024",
+      "publication_date": "2026-12-15",
+      "sale_type": "Senza Incanto",
+      "sale_date": "2027-01-26T12:00",
+      "offer_deadline": "2027-01-22T12:00",
+      "base_auction_price": "18,49 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675157",
+      "detail_verified": true
+    },
+    {
+      "title": "71 TITOLI PAC CON NUMERO PROGRESSIVO DA 000002380107 A 000002380177, VALORE UNITARIO 142,29…",
+      "credit_description": "71 TITOLI PAC CON NUMERO PROGRESSIVO DA 000002380107 A 000002380177, VALORE UNITARIO 142,29, VALORE GRUPPO 10.102,59",
+      "asset_descriptions": [
+        "71 TITOLI PAC CON NUMERO PROGRESSIVO DA 000002380107 A 000002380177, VALORE UNITARIO 142,29, VALORE GRUPPO 10.102,59"
+      ],
+      "court_or_procedure": "Tribunale di IVREA - 1807/2024",
+      "publication_date": "2026-12-15",
+      "sale_type": "Senza Incanto",
+      "sale_date": "2027-01-26T12:00",
+      "offer_deadline": "2027-01-22T12:00",
+      "base_auction_price": "10.102,59 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675180",
+      "detail_verified": true
+    },
+    {
+      "title": "(Lotto n.1) - Cessione del credito maturato dalla Liquidazione Giudiziale verso l'affittuario…",
+      "credit_description": "(Lotto n.1) - Cessione del credito maturato dalla Liquidazione Giudiziale verso l'affittuario inadempiente per canoni di locazione non pagati sull'immobile aggiudicato il 27.11.2026, pre e post apertura procedura (03.12.2025) per un totale indicato in atti di  272.143,37 (di cui 81.404,50  pre-procedura ed 190.738,87? IVA inclusa post-procedura), da cui detrarre il deposito cauzionale di? 38.000,00 per un totale complessivo di 234.143,37.",
+      "asset_descriptions": [
+        "(Lotto n.1) - Cessione del credito maturato dalla Liquidazione Giudiziale verso l'affittuario inadempiente per canoni di locazione non pagati sull'immobile aggiudicato il 27.11.2026, pre e post apertura procedura (03.12.2025) per un totale indicato in atti di € 272.143,37 (di cui 81.404,50 € pre-procedura ed 190.738,87 € IVA inclusa post-procedura), da cui detrarre il deposito cauzionale di € 38.000,00 per un totale complessivo di 234.143,37. Si precisa che tutte le spese e gli adempimenti relativi alla cessione/trasferimento del credito ceduto saranno a totale ed esclusivo carico dell'aggiudicatario. Tutta la documentazione necessaria ad eseguire la due diligence in relazione al credito oggetto di vendita verrà messa a disposizione di ciascun interessato previa espressa richiesta e successiva sottoscrizione di un impegno alla riservatezza da inoltrare al seguente indirizzo PEC: lg123.2025parma@pecliquidazionigiudiziali.it. Per maggiori informazioni e per l'accesso alla documentazione rivolgersi al Curatore Dott.ssa Laura Tavani (Tel: 0521.289662- Email: tavani@stgconsulting.it. L'aggiudicazione e la conseguente cessione del credito si intendono esenti da IVA ai sensi dell'art. 10, comma 1, n. 1, del D.P.R. 26 ottobre 1972, n. 633, per le operazioni effettuate fino al 31 dicembre 2026, e ai sensi dell'art. 37, comma 1, lett. a), del D. Lgs. 19 gennaio 2026, n. 10 (Testo Unico IVA), per le operazioni effettuate a decorrere dal 1° gennaio 2027."
+      ],
+      "court_or_procedure": "Tribunale di PARMA - 123/2025",
+      "publication_date": "2026-12-15",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-02-04T15:00",
+      "offer_deadline": "2027-02-04T12:00",
+      "base_auction_price": "45.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4674962",
+      "detail_verified": true
+    },
+    {
+      "title": "LOTTO UNICO COMPOSTO DA N.3 TITOLI ORIGINARI EX ART.24 REGOLAMENTO UE N.1307/2013 RIFERITI ALLA…",
+      "credit_description": "LOTTO UNICO COMPOSTO DA N.3 TITOLI ORIGINARI EX ART.24 REGOLAMENTO UE N.1307/2013 RIFERITI ALLA CAMPAGNA TITOLI 2026",
+      "asset_descriptions": [
+        "LOTTO UNICO COMPOSTO DA N.3 TITOLI ORIGINARI EX ART.24 REGOLAMENTO UE N.1307/2013 RIFERITI ALLA CAMPAGNA TITOLI 2026"
+      ],
+      "court_or_procedure": "Tribunale di SALERNO - 1938/2026",
+      "publication_date": "2026-12-15",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2027-01-22T15:00",
+      "offer_deadline": "2027-01-22T12:00",
+      "base_auction_price": "988,08 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4674948",
+      "detail_verified": true
+    }
+  ]
+}
