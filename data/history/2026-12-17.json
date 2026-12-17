@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-12-17T23:30:37.818Z",
+  "target_date": "2026-12-17",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 2,
+    "candidates_checked": 2,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-17",
+        "oldest": "2026-11-26",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-26",
+        "oldest": "2026-11-12",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-17"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "Nr. 166 titoli azionari detenuti nella società Campus Bio-Medico Spa (c.f. 04050471004), come…",
+      "credit_description": "Nr. 166 titoli azionari detenuti nella società Campus Bio-Medico Spa (c.f. 04050471004), come descritti nella allegata perizia Dr. Mauro Bonera. Aggiudicazione sottoposta a clausola di statutaria di gradimento. Vedasi bando d'asta per tutte le modalità di vendita.",
+      "asset_descriptions": [
+        "Nr. 166 titoli azionari detenuti nella società Campus Bio-Medico Spa (c.f. 04050471004), come descritta nella allegata perizia Dr. Mauro Bonera. Aggiudicazione sottoposta a clausola statutaria di gradimento. Vedasi bando d'asta per tutte le modalità di vendita."
+      ],
+      "court_or_procedure": "Tribunale di BRESCIA - 202/2018",
+      "publication_date": "2026-12-17",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-14T15:00",
+      "offer_deadline": "2026-01-12T15:00",
+      "base_auction_price": "38.951,90 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675980",
+      "detail_verified": true
+    },
+    {
+      "title": "LOTTO 1: Cessione in blocco crediti deteriorati, quali crediti portati da titoli giudiziari…",
+      "credit_description": "LOTTO 1: Cessione in blocco crediti deteriorati, quali crediti portati da titoli giudiziari divenuti definitivi in favore della società fallita in bonis vantati nei confronti di debitori persone fisiche e/o giuridiche, con due diligence svolta dal legale incaricato dal Fallimento sulla reperibilità e sulla capienza patrimoniale dei debitori, con le relative lettere di messa in mora e interruzione dei termini di prescrizione. Si precisa che sarà possibile prendere visione della documentazione",
+      "asset_descriptions": [
+        "LOTTO 1: Cessione in blocco crediti deteriorati, quali crediti portati da titoli giudiziari divenuti definitivi in favore della società fallita in bonis vantati nei confronti di debitori persone fisiche e/o giuridiche, con due diligence svolta dal legale incaricato dal Fallimento sulla reperibilità e sulla capienza patrimoniale dei debitori. Vendita competitiva telematica sui portali www.doauction.it e www.astemobili.it - Gruppo Edicom"
+      ],
+      "court_or_procedure": "Tribunale di ROMA - 375/2019",
+      "publication_date": "2026-12-17",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2027-02-17T12:00",
+      "offer_deadline": "2027-02-16T12:00",
+      "base_auction_price": "147.749,08 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4676650",
+      "detail_verified": true
+    }
+  ]
+}
