@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-16T07:42:43.367Z",
-  "target_date": "2026-12-15",
+  "checked_at": "2026-12-17T00:52:41.669Z",
+  "target_date": "2026-12-16",
   "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
   "status": "success",
   "error": null,
@@ -10,104 +10,119 @@
     "complete": true,
     "pages_checked": 2,
     "listings_seen": 96,
-    "candidates_found": 5,
-    "candidates_checked": 5,
+    "candidates_found": 6,
+    "candidates_checked": 6,
     "stop_reason": "page_only_older_dates",
     "pages": [
       {
         "page": 1,
         "listings": 48,
-        "newest": "2026-12-15",
-        "oldest": "2026-11-24",
+        "newest": "2026-12-16",
+        "oldest": "2026-11-25",
         "undated": 0,
         "ordered": true
       },
       {
         "page": 2,
         "listings": 48,
-        "newest": "2026-11-24",
-        "oldest": "2026-11-10",
+        "newest": "2026-11-25",
+        "oldest": "2026-11-11",
         "undated": 0,
         "ordered": true
       }
     ],
-    "site_newest_date": "2026-12-15"
+    "site_newest_date": "2026-12-16"
   },
   "announcement_errors": [],
   "announcements": [
     {
-      "title": "Vendita competitiva, in lotto unico, del credito IVA della società maturato e chiesto a rimborso…",
-      "credit_description": "Vendita competitiva, in lotto unico, del credito IVA della società maturato e chiesto a rimborso con la dichiarazione IVA relativa all’anno 2025, trasmessa in data 30 aprile 2026 (euro 85.457,00) e del credito IVA che maturerà negli anni 2026 e 2027 sino alla chiusura della procedura di Liquidazione del Patrimonio.",
+      "title": "LOTTO UNICO: QUOTE DI PARTECIPAZIONE PARI AL 100% DEL CAPITALE SOCIALE DI CATERINA PALMIERI SRL.…",
+      "credit_description": "LOTTO UNICO: QUOTE DI PARTECIPAZIONE PARI AL 100% DEL CAPITALE SOCIALE DI CATERINA PALMIERI SRL. SI PREGA DI PRENDERE ATTENTAMENTE VISIONE DELLA PERIZIA DEL CTU CON I SUOI RELATIVI ALLEGATI.",
       "asset_descriptions": [
-        "vendita competitiva, in lotto unico, del credito IVA della società maturato e chiesto a rimborso con la dichiarazione IVA relativa all’anno 2025, trasmessa in data 30 aprile 2026 (euro 85.457,00) e del credito IVA che maturerà negli anni 2026 e 2027 sino alla chiusura della procedura di Liquidazione del Patrimonio."
+        "LOTTO UNICO: QUOTE DI PARTECIPAZIONE PARI AL 100% DEL CAPITALE SOCIALE DI CATERINA PALMIERI SRL. SI PREGA DI PRENDERE ATTENTAMENTE VISIONE DELLA PERIZIA DEL CTU CON I SUOI RELATIVI ALLEGATI."
       ],
-      "court_or_procedure": "Tribunale di MILANO - 44/2022",
-      "publication_date": "2026-12-15",
+      "court_or_procedure": "Tribunale di ROMA - 2988/2024",
+      "publication_date": "2026-12-16",
       "sale_type": "Competitiva",
-      "sale_date": "2027-01-26T15:00",
-      "offer_deadline": "2026-01-25T12:00",
-      "base_auction_price": "40.000,00 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675307",
+      "sale_date": "2027-02-19T12:00",
+      "offer_deadline": "2027-02-19T11:45",
+      "base_auction_price": "504.065,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4676163",
       "detail_verified": true
     },
     {
-      "title": "UN TITOLO PAC CON NUMERO PROGRESSIVO 000002380178, VALORE UNITARIO 18,49",
-      "credit_description": "UN TITOLO PAC CON NUMERO PROGRESSIVO 000002380178, VALORE UNITARIO 18,49",
+      "title": "LOTTO 7: crediti fiscali – scadenza al 31 dicembre 2032Valore nominale complessivo: € 4.937,90",
+      "credit_description": "LOTTO 7: crediti fiscali – scadenza al 31 dicembre 2032Valore nominale complessivo: € 4.937,90",
       "asset_descriptions": [
-        "UN TITOLO PAC CON NUMERO PROGRESSIVO 000002380178, VALORE UNITARIO 18,49"
+        "LOTTO 7: crediti fiscali – scadenza al 31 dicembre 2032:• tracciabili – per un valore nominale complessivo di € 4.937,90. Si precisa che la cessione del credito si intende effettuata pro soluto, ossia senza garanzia da parte della Procedura. In particolare, con la presentazione dell’offerta, ciascun offerente dichiara di avere effettuato ogni indagine ritenuta opportuna per procedere all’acquisto e di avere avuto accesso, sotto vincolo di confidenzialità, alla documentazione richiesta, nonché di assumersi il rischio del pagamento e delle tempistiche di pagamento dell’Amministrazione Finanziaria. Verrà messa a disposizione degli interessati la stessa documentazione predisposta dalla Procedura per ciascun credito."
       ],
-      "court_or_procedure": "Tribunale di IVREA - 1807/2024",
-      "publication_date": "2026-12-15",
-      "sale_type": "Senza Incanto",
-      "sale_date": "2027-01-26T12:00",
-      "offer_deadline": "2027-01-22T12:00",
-      "base_auction_price": "18,49 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675157",
-      "detail_verified": true
-    },
-    {
-      "title": "71 TITOLI PAC CON NUMERO PROGRESSIVO DA 000002380107 A 000002380177, VALORE UNITARIO 142,29…",
-      "credit_description": "71 TITOLI PAC CON NUMERO PROGRESSIVO DA 000002380107 A 000002380177, VALORE UNITARIO 142,29, VALORE GRUPPO 10.102,59",
-      "asset_descriptions": [
-        "71 TITOLI PAC CON NUMERO PROGRESSIVO DA 000002380107 A 000002380177, VALORE UNITARIO 142,29, VALORE GRUPPO 10.102,59"
-      ],
-      "court_or_procedure": "Tribunale di IVREA - 1807/2024",
-      "publication_date": "2026-12-15",
-      "sale_type": "Senza Incanto",
-      "sale_date": "2027-01-26T12:00",
-      "offer_deadline": "2027-01-22T12:00",
-      "base_auction_price": "10.102,59 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675180",
-      "detail_verified": true
-    },
-    {
-      "title": "(Lotto n.1) - Cessione del credito maturato dalla Liquidazione Giudiziale verso l'affittuario…",
-      "credit_description": "(Lotto n.1) - Cessione del credito maturato dalla Liquidazione Giudiziale verso l'affittuario inadempiente per canoni di locazione non pagati sull'immobile aggiudicato il 27.11.2026, pre e post apertura procedura (03.12.2025) per un totale indicato in atti di  272.143,37 (di cui 81.404,50  pre-procedura ed 190.738,87? IVA inclusa post-procedura), da cui detrarre il deposito cauzionale di? 38.000,00 per un totale complessivo di 234.143,37.",
-      "asset_descriptions": [
-        "(Lotto n.1) - Cessione del credito maturato dalla Liquidazione Giudiziale verso l'affittuario inadempiente per canoni di locazione non pagati sull'immobile aggiudicato il 27.11.2026, pre e post apertura procedura (03.12.2025) per un totale indicato in atti di € 272.143,37 (di cui 81.404,50 € pre-procedura ed 190.738,87 € IVA inclusa post-procedura), da cui detrarre il deposito cauzionale di € 38.000,00 per un totale complessivo di 234.143,37. Si precisa che tutte le spese e gli adempimenti relativi alla cessione/trasferimento del credito ceduto saranno a totale ed esclusivo carico dell'aggiudicatario. Tutta la documentazione necessaria ad eseguire la due diligence in relazione al credito oggetto di vendita verrà messa a disposizione di ciascun interessato previa espressa richiesta e successiva sottoscrizione di un impegno alla riservatezza da inoltrare al seguente indirizzo PEC: lg123.2025parma@pecliquidazionigiudiziali.it. Per maggiori informazioni e per l'accesso alla documentazione rivolgersi al Curatore Dott.ssa Laura Tavani (Tel: 0521.289662- Email: tavani@stgconsulting.it. L'aggiudicazione e la conseguente cessione del credito si intendono esenti da IVA ai sensi dell'art. 10, comma 1, n. 1, del D.P.R. 26 ottobre 1972, n. 633, per le operazioni effettuate fino al 31 dicembre 2026, e ai sensi dell'art. 37, comma 1, lett. a), del D. Lgs. 19 gennaio 2026, n. 10 (Testo Unico IVA), per le operazioni effettuate a decorrere dal 1° gennaio 2027."
-      ],
-      "court_or_procedure": "Tribunale di PARMA - 123/2025",
-      "publication_date": "2026-12-15",
+      "court_or_procedure": "Tribunale di MILANO - 223/2025",
+      "publication_date": "2026-12-16",
       "sale_type": "Competitiva",
-      "sale_date": "2027-02-04T15:00",
-      "offer_deadline": "2027-02-04T12:00",
-      "base_auction_price": "45.000,00 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4674962",
+      "sale_date": "2027-01-28T10:00",
+      "offer_deadline": "2027-01-27T13:00",
+      "base_auction_price": "2.600,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675981",
       "detail_verified": true
     },
     {
-      "title": "LOTTO UNICO COMPOSTO DA N.3 TITOLI ORIGINARI EX ART.24 REGOLAMENTO UE N.1307/2013 RIFERITI ALLA…",
-      "credit_description": "LOTTO UNICO COMPOSTO DA N.3 TITOLI ORIGINARI EX ART.24 REGOLAMENTO UE N.1307/2013 RIFERITI ALLA CAMPAGNA TITOLI 2026",
+      "title": "LOTTO 6: crediti fiscali – scadenza al 31 dicembre 2031Valore nominale complessivo: € 63.956,20",
+      "credit_description": "LOTTO 6: crediti fiscali – scadenza al 31 dicembre 2031Valore nominale complessivo: € 63.956,20",
       "asset_descriptions": [
-        "LOTTO UNICO COMPOSTO DA N.3 TITOLI ORIGINARI EX ART.24 REGOLAMENTO UE N.1307/2013 RIFERITI ALLA CAMPAGNA TITOLI 2026"
+        "LOTTO 6: crediti fiscali – scadenza al 31 dicembre 2031:• tracciabili – per un valore nominale complessivo di € 4.937,90.• non tracciabili – per un valore nominale complessivo di € 59.018,30. Si precisa che la cessione del credito si intende effettuata pro soluto, ossia senza garanzia da parte della Procedura. In particolare, con la presentazione dell’offerta, ciascun offerente dichiara di avere effettuato ogni indagine ritenuta opportuna per procedere all’acquisto e di avere avuto accesso, sotto vincolo di confidenzialità, alla documentazione richiesta, nonché di assumersi il rischio del pagamento e delle tempistiche di pagamento dell’Amministrazione Finanziaria. Verrà messa a disposizione degli interessati la stessa documentazione predisposta dalla Procedura per ciascun credito."
       ],
-      "court_or_procedure": "Tribunale di SALERNO - 1938/2026",
-      "publication_date": "2026-12-15",
-      "sale_type": "Tramite Commissionario",
-      "sale_date": "2027-01-22T15:00",
-      "offer_deadline": "2027-01-22T12:00",
-      "base_auction_price": "988,08 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4674948",
+      "court_or_procedure": "Tribunale di MILANO - 223/2025",
+      "publication_date": "2026-12-16",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-28T10:00",
+      "offer_deadline": "2027-01-27T13:00",
+      "base_auction_price": "33.580,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675979",
+      "detail_verified": true
+    },
+    {
+      "title": "LOTTO 5: crediti fiscali – scadenza al 31 dicembre 2030Valore nominale complessivo: € 63.956,20",
+      "credit_description": "LOTTO 5: crediti fiscali – scadenza al 31 dicembre 2030Valore nominale complessivo: € 63.956,20",
+      "asset_descriptions": [
+        "LOTTO 5: crediti fiscali – scadenza al 31 dicembre 2030:• tracciabili – per un valore nominale complessivo di € 4.937,90.• non tracciabili – per un valore nominale complessivo di € 59.018,30. Si precisa che la cessione del credito si intende effettuata pro soluto, ossia senza garanzia da parte della Procedura. In particolare, con la presentazione dell’offerta, ciascun offerente dichiara di avere effettuato ogni indagine ritenuta opportuna per procedere all’acquisto e di avere avuto accesso, sotto vincolo di confidenzialità, alla documentazione richiesta, nonché di assumersi il rischio del pagamento e delle tempistiche di pagamento dell’Amministrazione Finanziaria. Verrà messa a disposizione degli interessati la stessa documentazione predisposta dalla Procedura per ciascun credito."
+      ],
+      "court_or_procedure": "Tribunale di MILANO - 223/2025",
+      "publication_date": "2026-12-16",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-28T10:00",
+      "offer_deadline": "2027-01-27T13:00",
+      "base_auction_price": "33.580,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675978",
+      "detail_verified": true
+    },
+    {
+      "title": "LOTTO 4: crediti fiscali – scadenza al 31 dicembre 2029Valore nominale complessivo: € 63.956,20",
+      "credit_description": "LOTTO 4: crediti fiscali – scadenza al 31 dicembre 2029Valore nominale complessivo: € 63.956,20",
+      "asset_descriptions": [
+        "LOTTO 4: crediti fiscali – scadenza al 31 dicembre 2029:• tracciabili – per un valore nominale complessivo di € 4.937,90.• non tracciabili – per un valore nominale complessivo di € 59.018,30. Si precisa che la cessione del credito si intende effettuata pro soluto, ossia senza garanzia da parte della Procedura. In particolare, con la presentazione dell’offerta, ciascun offerente dichiara di avere effettuato ogni indagine ritenuta opportuna per procedere all’acquisto e di avere avuto accesso, sotto vincolo di confidenzialità, alla documentazione richiesta, nonché di assumersi il rischio del pagamento e delle tempistiche di pagamento dell’Amministrazione Finanziaria. Verrà messa a disposizione degli interessati la stessa documentazione predisposta dalla Procedura per ciascun credito."
+      ],
+      "court_or_procedure": "Tribunale di MILANO - 223/2025",
+      "publication_date": "2026-12-16",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-28T10:00",
+      "offer_deadline": "2027-01-27T13:00",
+      "base_auction_price": "33.580,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675977",
+      "detail_verified": true
+    },
+    {
+      "title": "LOTTO 3: crediti fiscali – scadenza al 31 dicembre 2028Valore nominale complessivo: € 63.956,20",
+      "credit_description": "LOTTO 3: crediti fiscali – scadenza al 31 dicembre 2028Valore nominale complessivo: € 63.956,20",
+      "asset_descriptions": [
+        "LOTTO 3: crediti fiscali – scadenza al 31 dicembre 2028:• tracciabili – per un valore nominale complessivo di € 4.937,90.• non tracciabili – per un valore nominale complessivo di € 59.018,30. Si precisa che la cessione del credito si intende effettuata pro soluto, ossia senza garanzia da parte della Procedura. In particolare, con la presentazione dell’offerta, ciascun offerente dichiara di avere effettuato ogni indagine ritenuta opportuna per procedere all’acquisto e di avere avuto accesso, sotto vincolo di confidenzialità, alla documentazione richiesta, nonché di assumersi il rischio del pagamento e delle tempistiche di pagamento dell’Amministrazione Finanziaria. Verrà messa a disposizione degli interessati la stessa documentazione predisposta dalla Procedura per ciascun credito."
+      ],
+      "court_or_procedure": "Tribunale di MILANO - 223/2025",
+      "publication_date": "2026-12-16",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-28T10:00",
+      "offer_deadline": "2027-01-27T13:00",
+      "base_auction_price": "33.580,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675976",
       "detail_verified": true
     }
   ]
