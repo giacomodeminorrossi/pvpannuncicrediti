@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-17T23:30:37.818Z",
-  "target_date": "2026-12-17",
+  "checked_at": "2026-12-19T00:18:21.863Z",
+  "target_date": "2026-12-18",
   "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
   "status": "success",
   "error": null,
@@ -10,59 +10,75 @@
     "complete": true,
     "pages_checked": 2,
     "listings_seen": 96,
-    "candidates_found": 2,
-    "candidates_checked": 2,
+    "candidates_found": 3,
+    "candidates_checked": 3,
     "stop_reason": "page_only_older_dates",
     "pages": [
       {
         "page": 1,
         "listings": 48,
-        "newest": "2026-12-17",
-        "oldest": "2026-11-26",
+        "newest": "2026-12-18",
+        "oldest": "2026-11-27",
         "undated": 0,
         "ordered": true
       },
       {
         "page": 2,
         "listings": 48,
-        "newest": "2026-11-26",
+        "newest": "2026-11-27",
         "oldest": "2026-11-12",
         "undated": 0,
         "ordered": true
       }
     ],
-    "site_newest_date": "2026-12-17"
+    "page_reloads": 1,
+    "site_newest_date": "2026-12-18"
   },
   "announcement_errors": [],
   "announcements": [
     {
-      "title": "Nr. 166 titoli azionari detenuti nella società Campus Bio-Medico Spa (c.f. 04050471004), come…",
-      "credit_description": "Nr. 166 titoli azionari detenuti nella società Campus Bio-Medico Spa (c.f. 04050471004), come descritti nella allegata perizia Dr. Mauro Bonera. Aggiudicazione sottoposta a clausola di statutaria di gradimento. Vedasi bando d'asta per tutte le modalità di vendita.",
+      "title": "Società settore manutenzione e riparazione natanti da riporto.",
+      "credit_description": "Società settore manutenzione e riparazione natanti da riporto.",
       "asset_descriptions": [
-        "Nr. 166 titoli azionari detenuti nella società Campus Bio-Medico Spa (c.f. 04050471004), come descritta nella allegata perizia Dr. Mauro Bonera. Aggiudicazione sottoposta a clausola statutaria di gradimento. Vedasi bando d'asta per tutte le modalità di vendita."
+        "Quote societarie sttore manutenzione eriparazione natanti da riporto."
       ],
-      "court_or_procedure": "Tribunale di BRESCIA - 202/2018",
-      "publication_date": "2026-12-17",
-      "sale_type": "Competitiva",
-      "sale_date": "2027-01-14T15:00",
-      "offer_deadline": "2026-01-12T15:00",
-      "base_auction_price": "38.951,90 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4675980",
+      "court_or_procedure": "Tribunale di CASTROVILLARI - 1016/2025",
+      "publication_date": "2026-12-18",
+      "sale_type": "Senza Incanto",
+      "sale_date": "2027-01-29T15:00",
+      "offer_deadline": "2027-01-29T14:30",
+      "base_auction_price": "d'asta",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4677104",
       "detail_verified": true
     },
     {
-      "title": "LOTTO 1: Cessione in blocco crediti deteriorati, quali crediti portati da titoli giudiziari…",
-      "credit_description": "LOTTO 1: Cessione in blocco crediti deteriorati, quali crediti portati da titoli giudiziari divenuti definitivi in favore della società fallita in bonis vantati nei confronti di debitori persone fisiche e/o giuridiche, con due diligence svolta dal legale incaricato dal Fallimento sulla reperibilità e sulla capienza patrimoniale dei debitori, con le relative lettere di messa in mora e interruzione dei termini di prescrizione. Si precisa che sarà possibile prendere visione della documentazione",
+      "title": "Crediti fiscali per Bonus facciate, sconto facciate e sconto ristrutturazione ai sensi dell'art.…",
+      "credit_description": "Crediti fiscali per Bonus facciate, sconto facciate e sconto ristrutturazione ai sensi dell'art. 121 Dl 34/2020, di Euro 195.747,50 per un valore nominale pari al 70% e quindi pari ad Euro 137.023,25. Il tutto meglio specificato nel bando in allegato.",
       "asset_descriptions": [
-        "LOTTO 1: Cessione in blocco crediti deteriorati, quali crediti portati da titoli giudiziari divenuti definitivi in favore della società fallita in bonis vantati nei confronti di debitori persone fisiche e/o giuridiche, con due diligence svolta dal legale incaricato dal Fallimento sulla reperibilità e sulla capienza patrimoniale dei debitori. Vendita competitiva telematica sui portali www.doauction.it e www.astemobili.it - Gruppo Edicom"
+        "Crediti fiscali per Bonus facciate, sconto facciate e sconto ristrutturazione ai sensi dell'art. 121 Dl 34/2020, di Euro 195.747,50 per un valore nominale pari al 70% e quindi pari ad Euro 137.023,25. Il tutto meglio specificato nel bando in allegato."
       ],
-      "court_or_procedure": "Tribunale di ROMA - 375/2019",
-      "publication_date": "2026-12-17",
-      "sale_type": "Tramite Commissionario",
-      "sale_date": "2027-02-17T12:00",
-      "offer_deadline": "2027-02-16T12:00",
-      "base_auction_price": "147.749,08 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4676650",
+      "court_or_procedure": "Tribunale di ROMA - 453/2026",
+      "publication_date": "2026-12-18",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-26T12:00",
+      "offer_deadline": "2027-01-26T11:45",
+      "base_auction_price": "123.300,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4676913",
+      "detail_verified": true
+    },
+    {
+      "title": "Credito sconto superbonus 110 art. 119 DL 34/20, codice tributo 7719 utilizzabile nel 2027 di…",
+      "credit_description": "Credito sconto superbonus 110 art. 119 DL 34/20, codice tributo 7719 utilizzabile nel 2027 di valore nominale € 4.537,50",
+      "asset_descriptions": [
+        "Credito sconto superbonus 110 art. 119 DL 34/20, codice tributo 7719 utilizzabile nel 2027 di valore nominale € 4.537,50"
+      ],
+      "court_or_procedure": "Tribunale di MODENA - 171/2025",
+      "publication_date": "2026-12-18",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-02-25T10:45",
+      "offer_deadline": "2027-02-24T13:00",
+      "base_auction_price": "2.552,34 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4621136",
       "detail_verified": true
     }
   ]

@@ -1,0 +1,85 @@
+{
+  "checked_at": "2026-12-19T00:18:21.863Z",
+  "target_date": "2026-12-18",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 3,
+    "candidates_checked": 3,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-18",
+        "oldest": "2026-11-27",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-27",
+        "oldest": "2026-11-12",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "page_reloads": 1,
+    "site_newest_date": "2026-12-18"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "Società settore manutenzione e riparazione natanti da riporto.",
+      "credit_description": "Società settore manutenzione e riparazione natanti da riporto.",
+      "asset_descriptions": [
+        "Quote societarie sttore manutenzione eriparazione natanti da riporto."
+      ],
+      "court_or_procedure": "Tribunale di CASTROVILLARI - 1016/2025",
+      "publication_date": "2026-12-18",
+      "sale_type": "Senza Incanto",
+      "sale_date": "2027-01-29T15:00",
+      "offer_deadline": "2027-01-29T14:30",
+      "base_auction_price": "d'asta",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4677104",
+      "detail_verified": true
+    },
+    {
+      "title": "Crediti fiscali per Bonus facciate, sconto facciate e sconto ristrutturazione ai sensi dell'art.…",
+      "credit_description": "Crediti fiscali per Bonus facciate, sconto facciate e sconto ristrutturazione ai sensi dell'art. 121 Dl 34/2020, di Euro 195.747,50 per un valore nominale pari al 70% e quindi pari ad Euro 137.023,25. Il tutto meglio specificato nel bando in allegato.",
+      "asset_descriptions": [
+        "Crediti fiscali per Bonus facciate, sconto facciate e sconto ristrutturazione ai sensi dell'art. 121 Dl 34/2020, di Euro 195.747,50 per un valore nominale pari al 70% e quindi pari ad Euro 137.023,25. Il tutto meglio specificato nel bando in allegato."
+      ],
+      "court_or_procedure": "Tribunale di ROMA - 453/2026",
+      "publication_date": "2026-12-18",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-26T12:00",
+      "offer_deadline": "2027-01-26T11:45",
+      "base_auction_price": "123.300,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4676913",
+      "detail_verified": true
+    },
+    {
+      "title": "Credito sconto superbonus 110 art. 119 DL 34/20, codice tributo 7719 utilizzabile nel 2027 di…",
+      "credit_description": "Credito sconto superbonus 110 art. 119 DL 34/20, codice tributo 7719 utilizzabile nel 2027 di valore nominale € 4.537,50",
+      "asset_descriptions": [
+        "Credito sconto superbonus 110 art. 119 DL 34/20, codice tributo 7719 utilizzabile nel 2027 di valore nominale € 4.537,50"
+      ],
+      "court_or_procedure": "Tribunale di MODENA - 171/2025",
+      "publication_date": "2026-12-18",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-02-25T10:45",
+      "offer_deadline": "2027-02-24T13:00",
+      "base_auction_price": "2.552,34 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4621136",
+      "detail_verified": true
+    }
+  ]
+}
