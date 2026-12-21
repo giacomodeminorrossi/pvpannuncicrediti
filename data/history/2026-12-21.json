@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-21T22:29:36.195Z",
+  "target_date": "2026-12-21",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 1,
+    "candidates_checked": 1,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-21",
+        "oldest": "2026-11-27",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-11-27",
+        "oldest": "2026-11-12",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-21"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "LOTTO UNICO -TITOLI PAC-COMPOSTO DA 4 TITOLI ORIGINARI EX ART. 24 REGOLAMENTO UE N.1307/2013…",
+      "credit_description": "LOTTO UNICO -TITOLI PAC-COMPOSTO DA 4 TITOLI ORIGINARI EX ART. 24 REGOLAMENTO UE N.1307/2013 RIFERITI ALLA CAMPAGNA TITOLI 2026",
+      "asset_descriptions": [
+        "LOTTO UNICO -TITOLI PAC-COMPOSTO DA 4 TITOLI ORIGINARI EX ART. 24 REGOLAMENTO UE N.1307/2013 RIFERITI ALLA CAMPAGNA TITOLI 2026"
+      ],
+      "court_or_procedure": "Tribunale di SALERNO - 2540/2026",
+      "publication_date": "2026-12-21",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2027-01-22T15:00",
+      "offer_deadline": "2027-01-22T12:00",
+      "base_auction_price": "572,22 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4678342",
+      "detail_verified": true
+    }
+  ]
+}
