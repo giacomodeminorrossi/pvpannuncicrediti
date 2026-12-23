@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-12-23T00:21:21.468Z",
+  "target_date": "2026-12-22",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 5,
+    "candidates_checked": 5,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-22",
+        "oldest": "2026-12-01",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-12-01",
+        "oldest": "2026-11-12",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-22"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "Partecipazione azionaria 100% capitale Sacaim S.p.a.",
+      "credit_description": "Partecipazione azionaria 100% capitale Sacaim S.p.a.",
+      "asset_descriptions": [
+        "Partecipazione azionaria pari al 100% del capitale sociale di Sacaim S.p.a. (c.f. 01703680221)"
+      ],
+      "court_or_procedure": "Tribunale di TRIESTE - 19/2026",
+      "publication_date": "2026-12-22",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-02-22T15:00",
+      "offer_deadline": "2027-02-22T13:00",
+      "base_auction_price": "8.000.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4679885",
+      "detail_verified": true
+    },
+    {
+      "title": "LOTTO 31A- Lotto unico di 6 brevetti meglio descritti nell'avviso di vendita allegato.",
+      "credit_description": "LOTTO 31A- Lotto unico di 6 brevetti meglio descritti nell'avviso di vendita allegato.",
+      "asset_descriptions": [
+        "LOTTO 31A- Lotto unico di 6 brevetti meglio descritti nell'avviso di vendita allegato."
+      ],
+      "court_or_procedure": "Tribunale di ASCOLI PICENO - 6/2026",
+      "publication_date": "2026-12-22",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-01-23T21:00",
+      "offer_deadline": "2027-01-23T20:00",
+      "base_auction_price": "41.439,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4679720",
+      "detail_verified": true
+    },
+    {
+      "title": "Titoli PAC",
+      "credit_description": "Titoli PAC",
+      "asset_descriptions": [
+        "Titoli PAC"
+      ],
+      "court_or_procedure": "Tribunale di PESCARA - 396/2024",
+      "publication_date": "2026-12-22",
+      "sale_type": "Senza Incanto",
+      "sale_date": "2027-02-16T18:00",
+      "offer_deadline": "2027-02-15T12:00",
+      "base_auction_price": "5.257,41 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4679458",
+      "detail_verified": true
+    },
+    {
+      "title": "LOTTO 1: credito IVA da cedersi pro-soluto ex art. 215 co. 1 CCI, allo stato quantificato in €…",
+      "credit_description": "LOTTO 1: credito IVA da cedersi pro-soluto ex art. 215 co. 1 CCI, allo stato quantificato in € 29.256,00, in attesa della presentazione della dichiarazione IVA 2027 periodo d’imposta 2026. Si segnala che i potenziali offerenti potranno richiedere accesso alla documentazione relativa al credito oggetto di cessione mediante accesso alla Data Room Virtuale (VDR), previa sottoscrizione di un impegno di riservatezza dal seguente link: https://dataroom.asteannunci.it/lg-417-2025. Vendita competitiv",
+      "asset_descriptions": [
+        "LOTTO 1: credito IVA da cedersi pro-soluto ex art. 215 co. 1 CCI, allo stato quantificato in € 29.256,00, in attesa della presentazione della dichiarazione IVA 2027 periodo d’imposta 2026. Vendita competitiva telematica sui portali www.doauction.it e www.astemobili.it - Gruppo Edicom"
+      ],
+      "court_or_procedure": "Tribunale di MILANO - 417/2025",
+      "publication_date": "2026-12-22",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2027-02-17T12:00",
+      "offer_deadline": "2027-02-16T12:00",
+      "base_auction_price": "16.090,80 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4679579",
+      "detail_verified": true
+    },
+    {
+      "title": "Il Curatore è interessato a ricevere offerte di acquisto per il Lotto Unico: Crediti fiscali per…",
+      "credit_description": "Il Curatore è interessato a ricevere offerte di acquisto per il Lotto Unico: Crediti fiscali per “sconto ristrutturazione art. 121 D.L. n. 34-2020” codice tributo 7716 di complessivi nominali Euro 86.280,80, con rate utilizzabili dal 2027 al 2033, prezzo base Euro 50.000. Vendita con modalità sincrona telematica sul sito www.fallcoaste.it come dettagliato nel disciplinare pubblicato. Offerte con modalità telematica entro il 15.2.2027 ore 13.00; gara con modalità sincrona telematica il 16.2.2027 ore 15.00.",
+      "asset_descriptions": [
+        "Il Curatore è interessato a ricevere offerte di acquisto per il Lotto Unico: Crediti fiscali per “sconto ristrutturazione art. 121 D.L. n. 34-2020” codice tributo 7716 di complessivi nominali Euro 86.280,80, con rate utilizzabili dal 2027 al 2033, prezzo base Euro 50.000. Vendita con modalità sincrona telematica sul sito www.fallcoaste.it come dettagliato nel disciplinare pubblicato. Offerte con modalità telematica entro il 15.2.2027 ore 13.00; gara con modalità sincrona telematica il 16.2.2027 ore 15.00."
+      ],
+      "court_or_procedure": "Tribunale di MILANO - 485/2026",
+      "publication_date": "2026-12-22",
+      "sale_type": "Competitiva",
+      "sale_date": "2027-02-16T15:00",
+      "offer_deadline": "2027-02-15T13:00",
+      "base_auction_price": "50.000,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4679071",
+      "detail_verified": true
+    }
+  ]
+}
