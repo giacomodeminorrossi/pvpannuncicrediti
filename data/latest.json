@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T01:37:04.509Z",
-  "target_date": "2026-12-23",
+  "checked_at": "2026-12-25T02:23:10.470Z",
+  "target_date": "2026-12-24",
   "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
   "status": "success",
   "error": null,
@@ -8,10 +8,10 @@
   "errors": [],
   "coverage": {
     "complete": true,
-    "pages_checked": 2,
-    "listings_seen": 96,
-    "candidates_found": 3,
-    "candidates_checked": 3,
+    "pages_checked": 1,
+    "listings_seen": 48,
+    "candidates_found": 0,
+    "candidates_checked": 0,
     "stop_reason": "page_only_older_dates",
     "pages": [
       {
@@ -21,64 +21,11 @@
         "oldest": "2026-12-03",
         "undated": 0,
         "ordered": true
-      },
-      {
-        "page": 2,
-        "listings": 48,
-        "newest": "2026-12-02",
-        "oldest": "2026-11-12",
-        "undated": 0,
-        "ordered": true
       }
     ],
+    "page_reloads": 2,
     "site_newest_date": "2026-12-23"
   },
   "announcement_errors": [],
-  "announcements": [
-    {
-      "title": "Credito da decreto ingiuntivo definitivo",
-      "credit_description": "Credito da decreto ingiuntivo definitivo",
-      "asset_descriptions": [
-        "Il Fallimento pone in vendita pro soluto in unico lotto:- credito di euro 445.110,2, oltre interessi, e spese liquidate in euro 3.000,00, oltre accessori ed oneri di legge, nonché euro 634,00 per esborsi; il tutto portato dal decreto ingiuntivo n. 26590/2018, definitivo, emesso dal Tribunale di Roma in favore del Fallimento Delta Petroli S.p.A. e nei confronti del Sig. U.M. e, stante il suo decesso, da far valere nei confronti dei di lui Eredi, garantito da ipoteca giudiziale iscritta presso la Conservatoria di Roma 1, in data 18 gennaio 2019, reg. gen 5809, reg. part.577;- diritti nascenti dal contenzioso R.G. 755/2025 (reclamo avverso il provvedimento del Tribunale di Roma di inammissibilità del ricorso ex art. 481 c.c.) promosso e da promuovere inerente al suddetto credito nonchè ogni diritto connesso e correlato agli stessi.al prezzo base che dovrà essere superiore ad € 30.000,00 (trentamila/00), oltre oneri di legge, mediante acquisizione di offerte migliorative."
-      ],
-      "court_or_procedure": "Tribunale di ROMA - 288/2017",
-      "publication_date": "2026-12-23",
-      "sale_type": "Competitiva",
-      "sale_date": "2027-03-09T15:00",
-      "offer_deadline": "2027-03-08T17:00",
-      "base_auction_price": "30.000,00 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4680608",
-      "detail_verified": true
-    },
-    {
-      "title": "Cessione crediti fiscali da bonus edilizi risultanti dai prospetti della Piattaforma cessione…",
-      "credit_description": "Cessione crediti fiscali da bonus edilizi risultanti dai prospetti della Piattaforma cessione crediti dell’Agenzia delle Entrate, \"Superbonus 110%\".",
-      "asset_descriptions": [
-        "Cessione crediti fiscali da bonus edilizi risultanti dai prospetti della Piattaforma cessione crediti dell’Agenzia delle Entrate, \"Superbonus 110%\""
-      ],
-      "court_or_procedure": "Tribunale di MONZA - 57/2025",
-      "publication_date": "2026-12-23",
-      "sale_type": "Competitiva",
-      "sale_date": "2027-01-29T15:00",
-      "offer_deadline": "2027-01-29T14:50",
-      "base_auction_price": "158.000,00 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4680601",
-      "detail_verified": true
-    },
-    {
-      "title": "Credito IVA 2023 di € 780.000,00, già chiesto a rimborso all'Agenzia delle Entrate. Base d'asta €…",
-      "credit_description": "Credito IVA 2023 di € 780.000,00, già chiesto a rimborso all'Agenzia delle Entrate. Base d'asta € 624.000,00, pari all'80% del nominale. Cessione pro soluto,Offerte entro il 02/02/2027 ore 12.00.",
-      "asset_descriptions": [
-        "CREDITO IVA 2023 DA € 780.000,00 – BASE D'ASTA € 624.000,00 È in vendita, in lotto unico, il credito IVA di € 780.000,00 relativo all'anno d'imposta 2023, vantato verso l'Erario da Buonitalia S.p.A. in liquidazione (Concordato Preventivo n. 113/2012, Tribunale di Roma). La base d'asta corrisponde all'80% del valore nominale. Il credito è già stato chiesto a rimborso: l'istanza è stata presentata il 27/09/2024 all'Agenzia delle Entrate, Direzione Provinciale I di Roma, ed è tuttora pendente. La cessione è pro soluto, nello stato di fatto e di diritto in cui il credito si trova. Atto di cessione, notifiche e imposta di registro sono a carico dell'aggiudicatario.COME PARTECIPAREOccorre registrarsi su www.vanguardtools.it e firmare l'impegno di riservatezza, che dà accesso alla documentazione completa. Le offerte si presentano solo sul portale, entro le ore 12.00 del 02/02/2027, con cauzione del 10% del prezzo offerto. In presenza di più offerte valide, la gara si svolge online lo stesso giorno alle ore 13.00, con rilancio minimo di € 5.000,00. Condizioni complete nell'avviso di vendita allegato. Informazioni: Vanguard S.r.l., PEC vanguardsrl_@legalmail.it"
-      ],
-      "court_or_procedure": "Tribunale di ROMA - 113/2012",
-      "publication_date": "2026-12-23",
-      "sale_type": "Senza Incanto",
-      "sale_date": "2027-02-02T13:00",
-      "offer_deadline": "2027-02-02T12:00",
-      "base_auction_price": "624.000,00 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4680302",
-      "detail_verified": true
-    }
-  ]
+  "announcements": []
 }
