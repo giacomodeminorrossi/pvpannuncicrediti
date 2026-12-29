@@ -1,0 +1,84 @@
+{
+  "checked_at": "2026-12-29T00:57:52.510Z",
+  "target_date": "2026-12-28",
+  "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "errors": [],
+  "coverage": {
+    "complete": true,
+    "pages_checked": 2,
+    "listings_seen": 96,
+    "candidates_found": 3,
+    "candidates_checked": 3,
+    "stop_reason": "page_only_older_dates",
+    "pages": [
+      {
+        "page": 1,
+        "listings": 48,
+        "newest": "2026-12-28",
+        "oldest": "2026-12-03",
+        "undated": 0,
+        "ordered": true
+      },
+      {
+        "page": 2,
+        "listings": 48,
+        "newest": "2026-12-03",
+        "oldest": "2026-11-13",
+        "undated": 0,
+        "ordered": true
+      }
+    ],
+    "site_newest_date": "2026-12-28"
+  },
+  "announcement_errors": [],
+  "announcements": [
+    {
+      "title": "quote pari al 34 % del capitale sociale della Società \"Comunicazione e Consulenza Srl\"",
+      "credit_description": "quote pari al 34 % del capitale sociale della Società \"Comunicazione e Consulenza Srl\"",
+      "asset_descriptions": [
+        "quote pari al 34 % del capitale sociale della Società \"Comunicazione e Consulenza Srl\""
+      ],
+      "court_or_procedure": "Tribunale di MACERATA - 670/2024",
+      "publication_date": "2026-12-28",
+      "sale_type": "Con Incanto",
+      "sale_date": "2027-03-10T10:05",
+      "offer_deadline": "2027-03-09T12:00",
+      "base_auction_price": "1.160,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4680492",
+      "detail_verified": true
+    },
+    {
+      "title": "Quota di partecipazione pari al 100% nella Vettore Costruzioni s.r.l.",
+      "credit_description": "Quota di partecipazione pari al 100% nella Vettore Costruzioni s.r.l.",
+      "asset_descriptions": [
+        "Quota di partecipazione pari al 100% nella Vettore Costruzioni s.r.l."
+      ],
+      "court_or_procedure": "Tribunale di VELLETRI - 1084/2022",
+      "publication_date": "2026-12-28",
+      "sale_type": "Tramite Commissionario",
+      "sale_date": "2027-03-03T10:31",
+      "offer_deadline": "2027-03-03T10:30",
+      "base_auction_price": "146.078,00 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4680915",
+      "detail_verified": true
+    },
+    {
+      "title": "N. 1.021 azioni della Banca di Credito Popolare Soc. Coop. per azioni con sede legale in Torre del…",
+      "credit_description": "N. 1.021 azioni della Banca di Credito Popolare Soc. Coop. per azioni con sede legale in Torre del Greco al Corso V. Emanuele “P.zzo Vallelonga”, codice fiscale 00423310630, iscritta al registro delle imprese di Napoli numero Rea NA-263669",
+      "asset_descriptions": [
+        "N. 1.021 azioni della Banca di Credito Popolare Soc. Coop. per azioni con sede legale in Torre del Greco al Corso V. Emanuele “P.zzo Vallelonga”, codice fiscale 00423310630, iscritta al registro delle imprese di Napoli numero Rea NA-263669"
+      ],
+      "court_or_procedure": "Tribunale di TORRE ANNUNZIATA - 673/2022",
+      "publication_date": "2026-12-28",
+      "sale_type": "Senza Incanto",
+      "sale_date": "2027-03-09T16:00",
+      "offer_deadline": "2027-03-08T13:00",
+      "base_auction_price": "8.545,77 €",
+      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4674229",
+      "detail_verified": true
+    }
+  ]
+}
