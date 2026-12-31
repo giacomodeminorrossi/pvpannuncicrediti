@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-30T03:26:25.799Z",
-  "target_date": "2026-12-29",
+  "checked_at": "2026-12-31T00:58:59.043Z",
+  "target_date": "2026-12-30",
   "source_url": "https://pvp.giustizia.it/pvp/it/lista_annunci.page?searchType=searchForm&page=0&size=48&sortProperty=dataPubblicazione,desc&sortAlpha=citta,asc&searchWith=Raggio%20d%27azione&codTipoLotto=VALORI/CREDITI&raggioAzione=25",
   "status": "success",
   "error": null,
@@ -8,10 +8,10 @@
   "errors": [],
   "coverage": {
     "complete": true,
-    "pages_checked": 2,
-    "listings_seen": 96,
-    "candidates_found": 1,
-    "candidates_checked": 1,
+    "pages_checked": 1,
+    "listings_seen": 48,
+    "candidates_found": 0,
+    "candidates_checked": 0,
     "stop_reason": "page_only_older_dates",
     "pages": [
       {
@@ -21,34 +21,11 @@
         "oldest": "2026-12-03",
         "undated": 0,
         "ordered": true
-      },
-      {
-        "page": 2,
-        "listings": 48,
-        "newest": "2026-12-03",
-        "oldest": "2026-11-13",
-        "undated": 0,
-        "ordered": true
       }
     ],
+    "page_reloads": 2,
     "site_newest_date": "2026-12-29"
   },
   "announcement_errors": [],
-  "announcements": [
-    {
-      "title": "quota partecipazione 100 % capitale società \"Engineering Service Srls\" (valore nominale intero…",
-      "credit_description": "quota partecipazione 100 % capitale società \"Engineering Service Srls\" (valore nominale intero capitale sociale € 1-uno) sede legale Porto Torres Via Foscolo 3 codice fiscale e Partita IVA 02974180909-cod. REA 219664 valore di stima diretta del curatore € 20.000-aumento minimo€ 1.000",
-      "asset_descriptions": [
-        "quota partecipazione 100 % capitale società \"Engineering Service Srls\" (valore nominale intero capitale sociale € 1-uno) sede legale Porto Torres Via Foscolo 3 codice fiscale e Partita IVA 02974180909-cod. REA 219664 valore di stima diretta del curatore € 20.000-aumento minimo€ 1.000"
-      ],
-      "court_or_procedure": "Tribunale di SASSARI - 2/2023",
-      "publication_date": "2026-12-29",
-      "sale_type": "Competitiva",
-      "sale_date": "2027-02-18T16:00",
-      "offer_deadline": "2027-02-17T18:00",
-      "base_auction_price": "20.000,00 €",
-      "official_url": "https://pvp.giustizia.it/pvp/it/detail_annuncio.page?idAnnuncio=4681606",
-      "detail_verified": true
-    }
-  ]
+  "announcements": []
 }
